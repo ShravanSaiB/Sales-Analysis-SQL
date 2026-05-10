@@ -31,25 +31,19 @@ This project is regarding the Sales over different Segments, Categories and Citi
 
 ### Main Dashboard
 
-[Dashboard Overview](docs/sales_analysis_dashboard.png)
-
-
+[Sales Analysis Dashboard](Docs/sales_analysis_dashboard.png)
 
 ### City Details Page
 
-[City Details](docs/drill_through_city.png)
-
-
+[Drill Through City](Docs/drill_through_city.png)
 
 ### Executive Summary Page
 
-[Summary](docs/summary.png)
-
-
+[Summary](Docs/summary.png)
 
 ### Tooltip Demo
 
-[Tooltip Demo](docs/tooltip_demo.png)
+[Tooltip Demo](Docs/tooltip_demo.png)
 
 # Conclusion.
 
