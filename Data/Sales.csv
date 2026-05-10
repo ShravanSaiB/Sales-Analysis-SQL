@@ -1,0 +1,1001 @@
+﻿Row_ID,Order_ID,Order_Date,Ship_Date,Customer_Name,Segment,City,Category,Product_Name,Sales,Quantity,Discount,Profit
+1,ORD00001,05-06-2024,12-06-2024,Richard Franklin,Corporate,Chennai,Grocery,Drop Grocery,2194.79,4,0.19,226.49
+2,ORD00002,06-04-2025,13-04-2025,Felicia Edwards,Corporate,Delhi,Furniture,Sell Grocery,9106.15,2,0.16,-1766.93
+3,ORD00003,31-01-2026,01-02-2026,Travis Castillo,Corporate,Hyderabad,Electronics,Relationship Furniture,2347.18,9,0.24,346.56
+4,ORD00004,26-09-2025,29-09-2025,Jeremy Flores,Consumer,Hyderabad,Beauty,Check Furniture,3520.75,5,0.48,619.03
+5,ORD00005,31-08-2024,02-09-2024,Erica Salazar,Home Office,Chennai,Furniture,Plan Beauty,4220.28,8,0.18,607.86
+6,ORD00006,03-08-2024,05-08-2024,Kathleen Morales,Corporate,Mumbai,Fashion,Two Fashion,807.91,1,0.09,-43.49
+7,ORD00007,14-03-2026,19-03-2026,Lisa Maldonado,Corporate,Bangalore,Electronics,Theory Fashion,2025.16,10,0.04,371.19
+8,ORD00008,05-04-2026,08-04-2026,Nathan Wilson Jr.,Home Office,Mumbai,Grocery,Audience Grocery,1731.38,3,0.32,282.17
+9,ORD00009,03-07-2024,09-07-2024,Kyle Aguilar,Home Office,Hyderabad,Grocery,Maybe Furniture,7401.06,7,0.01,1244.81
+10,ORD00010,02-08-2024,06-08-2024,Jennifer Cline,Corporate,Pune,Furniture,Source Electronics,6091.33,1,0,-1152.74
+11,ORD00011,21-10-2025,22-10-2025,April Owens,Corporate,Pune,Electronics,Main Grocery,1584.46,2,0.45,189.17
+12,ORD00012,09-08-2024,15-08-2024,Michael Barton,Corporate,Bangalore,Grocery,Would Furniture,8013,5,0.03,-1098.18
+13,ORD00013,14-04-2025,20-04-2025,Adrian Harrison,Home Office,Delhi,Beauty,History Fashion,3900.11,5,0.23,-33.93
+14,ORD00014,05-09-2025,08-09-2025,Debbie Wolfe,Consumer,Chennai,Furniture,Discussion Furniture,3383.42,6,0.14,-554.52
+15,ORD00015,12-06-2024,17-06-2024,Christopher Morales,Consumer,Mumbai,Electronics,Western Furniture,1860.55,8,0.42,395.29
+16,ORD00016,28-06-2024,04-07-2024,Christine Pennington,Consumer,Chennai,Beauty,Test Electronics,1779.41,6,0.23,607.99
+17,ORD00017,03-08-2025,05-08-2025,Jessica Harrison,Consumer,Delhi,Beauty,Each Grocery,1514.23,4,0.4,338.63
+18,ORD00018,27-05-2025,31-05-2025,Frank Smith,Consumer,Pune,Furniture,Sure Furniture,9240.91,6,0.06,-841.89
+19,ORD00019,23-05-2025,26-05-2025,Jacqueline Ramirez,Consumer,Pune,Electronics,Base Fashion,3219.52,10,0.12,110.69
+20,ORD00020,16-09-2025,17-09-2025,Philip Larson,Consumer,Delhi,Furniture,Necessary Electronics,8241.34,4,0.28,1587.84
+21,ORD00021,29-04-2025,06-05-2025,Mr. Brandon Gray PhD,Consumer,Mumbai,Beauty,His Grocery,1930.95,8,0.08,312.78
+22,ORD00022,02-10-2025,04-10-2025,Edwin Kaiser,Corporate,Hyderabad,Grocery,Girl Furniture,1271.82,5,0,-44.13
+23,ORD00023,11-11-2025,13-11-2025,Jessica Conner,Consumer,Mumbai,Grocery,Late Grocery,1789.16,2,0.1,623.86
+24,ORD00024,09-04-2026,12-04-2026,Brian Thompson,Corporate,Pune,Fashion,Fall Furniture,8254.94,8,0.23,1874.98
+25,ORD00025,23-06-2025,29-06-2025,Destiny Nguyen,Consumer,Delhi,Furniture,Out Fashion,9808.42,5,0.34,858.79
+26,ORD00026,28-07-2024,30-07-2024,Raymond Tapia,Consumer,Chennai,Beauty,Can Furniture,9446.52,3,0.03,89.51
+27,ORD00027,20-12-2025,23-12-2025,Anthony Schwartz,Corporate,Pune,Fashion,Important Fashion,1111.59,7,0.43,294.98
+28,ORD00028,16-05-2024,17-05-2024,Thomas Carlson,Corporate,Mumbai,Grocery,Issue Beauty,7177,10,0.14,80.86
+29,ORD00029,04-06-2025,05-06-2025,Melissa Smith,Home Office,Chennai,Grocery,Resource Beauty,3390.14,5,0.15,429.84
+30,ORD00030,08-07-2025,13-07-2025,Stephanie Gray,Corporate,Chennai,Fashion,Wife Grocery,2721.27,10,0.14,811.06
+31,ORD00031,14-05-2025,18-05-2025,Cheryl Bryant,Home Office,Bangalore,Fashion,Walk Grocery,120.81,2,0.26,18.26
+32,ORD00032,20-05-2025,26-05-2025,Zachary Spencer,Consumer,Delhi,Grocery,Spend Electronics,3193.55,9,0.46,426.97
+33,ORD00033,24-03-2026,29-03-2026,Jeremiah Aguirre,Home Office,Pune,Furniture,Land Furniture,5165.12,5,0.12,954.31
+34,ORD00034,07-02-2026,11-02-2026,Sandra Beck,Home Office,Chennai,Fashion,Very Furniture,7326.44,7,0.13,416.16
+35,ORD00035,23-01-2026,26-01-2026,Robert Maxwell,Consumer,Mumbai,Electronics,Across Fashion,7042.15,5,0.3,827.19
+36,ORD00036,16-04-2025,17-04-2025,Andrew Hernandez MD,Home Office,Hyderabad,Electronics,Scene Electronics,9669.54,6,0.26,2471.36
+37,ORD00037,17-02-2026,24-02-2026,Ryan Smith,Home Office,Delhi,Furniture,Myself Furniture,9222.89,10,0.1,379.52
+38,ORD00038,19-06-2025,23-06-2025,Michael Weber,Home Office,Mumbai,Beauty,Lay Beauty,8074.52,4,0.4,-925.18
+39,ORD00039,18-03-2026,25-03-2026,John Lee,Home Office,Pune,Grocery,Heart Beauty,4763.26,6,0.5,-879.31
+40,ORD00040,20-09-2025,21-09-2025,Madison Moreno,Corporate,Bangalore,Furniture,Special Furniture,1429.79,8,0.15,138.07
+41,ORD00041,18-11-2025,25-11-2025,Angela Miller,Corporate,Chennai,Electronics,Treatment Furniture,9634.91,9,0.02,2950.28
+42,ORD00042,05-12-2025,12-12-2025,Lisa Stewart,Consumer,Bangalore,Electronics,Well Furniture,7280.61,2,0.31,2340.87
+43,ORD00043,11-03-2025,15-03-2025,Donna Mccullough,Consumer,Mumbai,Fashion,Break Grocery,7162.43,6,0.29,-1376.74
+44,ORD00044,21-03-2025,27-03-2025,Carla Duncan,Corporate,Pune,Beauty,Business Electronics,1313.79,2,0.42,-199.82
+45,ORD00045,06-03-2025,10-03-2025,Christopher Miller,Home Office,Bangalore,Electronics,Manage Fashion,5513.01,1,0.18,1705.68
+46,ORD00046,07-08-2025,09-08-2025,Anthony Miller,Consumer,Pune,Fashion,Purpose Fashion,1674.39,7,0.26,75.36
+47,ORD00047,15-06-2024,22-06-2024,Jonathan Livingston,Corporate,Chennai,Furniture,Bill Furniture,6555.72,5,0.11,1373.16
+48,ORD00048,26-06-2025,03-07-2025,Tammy Mitchell,Consumer,Delhi,Grocery,Source Grocery,2813.77,6,0.23,-422.75
+49,ORD00049,04-07-2024,05-07-2024,Jason Nelson,Home Office,Pune,Fashion,Truth Furniture,9777.65,2,0.45,1063.91
+50,ORD00050,26-09-2025,28-09-2025,Christopher Smith PhD,Consumer,Chennai,Furniture,Imagine Furniture,3683.09,8,0.38,307.63
+51,ORD00051,28-01-2025,01-02-2025,Lisa Henderson,Home Office,Pune,Grocery,Choice Furniture,1602.99,8,0.05,366.4
+52,ORD00052,08-04-2026,14-04-2026,Sharon Lee,Consumer,Chennai,Beauty,Tv Furniture,6999.13,2,0.29,-852.42
+53,ORD00053,08-09-2025,09-09-2025,Scott Myers,Home Office,Bangalore,Electronics,Budget Fashion,9515.21,9,0.03,-858.18
+54,ORD00054,16-10-2025,18-10-2025,Lisa Ochoa,Home Office,Chennai,Beauty,And Grocery,6865.05,2,0.28,1317.04
+55,ORD00055,19-02-2025,21-02-2025,Christopher Mcdonald,Home Office,Chennai,Fashion,North Grocery,3562.97,1,0.18,-236.44
+56,ORD00056,20-11-2025,22-11-2025,Jessica Jones,Home Office,Pune,Grocery,Knowledge Grocery,980.55,4,0.36,-106.38
+57,ORD00057,28-08-2025,03-09-2025,Michelle Sharp,Consumer,Bangalore,Electronics,Rather Fashion,3364.57,8,0.42,511.22
+58,ORD00058,09-08-2024,11-08-2024,April George,Corporate,Hyderabad,Grocery,Social Electronics,4276.24,3,0.42,-52.47
+59,ORD00059,06-05-2025,11-05-2025,Charles Zavala,Corporate,Delhi,Furniture,Building Electronics,1434.84,5,0.34,329.57
+60,ORD00060,08-07-2024,11-07-2024,Donna Fields,Home Office,Chennai,Fashion,Prepare Electronics,7077.44,9,0.46,1143.87
+61,ORD00061,16-10-2024,19-10-2024,Catherine Barnett,Consumer,Pune,Grocery,Design Furniture,4707.69,8,0.44,1269.84
+62,ORD00062,21-11-2024,24-11-2024,Shawn Morris,Home Office,Bangalore,Beauty,Play Beauty,2694.44,7,0.26,326.87
+63,ORD00063,31-12-2024,06-01-2025,Patrick Welch,Consumer,Delhi,Electronics,Doctor Beauty,427.95,8,0.14,20.34
+64,ORD00064,13-06-2025,19-06-2025,Michael Sandoval,Consumer,Pune,Furniture,Player Furniture,3136.63,5,0,697.08
+65,ORD00065,05-03-2026,06-03-2026,Thomas Arias,Corporate,Hyderabad,Grocery,Major Fashion,7911.7,9,0.46,-172.23
+66,ORD00066,13-07-2025,20-07-2025,John Wall,Consumer,Bangalore,Electronics,Type Electronics,7099.44,10,0.48,1411.8
+67,ORD00067,05-09-2025,09-09-2025,Latasha Warner,Consumer,Chennai,Electronics,Around Fashion,7063.17,8,0.41,992.11
+68,ORD00068,21-08-2024,27-08-2024,Theresa Medina,Consumer,Delhi,Beauty,This Grocery,6084.18,3,0.5,628.67
+69,ORD00069,31-07-2024,06-08-2024,Gary Mcknight,Corporate,Mumbai,Fashion,Spend Beauty,3987.93,1,0.31,24.67
+70,ORD00070,25-01-2026,26-01-2026,Paul Le,Corporate,Hyderabad,Fashion,Produce Furniture,2077.94,6,0.1,-83.46
+71,ORD00071,19-06-2025,24-06-2025,Ryan Villanueva,Corporate,Bangalore,Fashion,Very Beauty,5662.04,1,0.06,1047.75
+72,ORD00072,18-06-2024,22-06-2024,Mark Parrish,Consumer,Mumbai,Beauty,Identify Furniture,2791,5,0.09,-134.3
+73,ORD00073,26-11-2024,30-11-2024,David Avery,Home Office,Mumbai,Furniture,Above Fashion,5640.3,1,0.48,398.28
+74,ORD00074,22-07-2024,29-07-2024,Cynthia Ortega DVM,Corporate,Hyderabad,Furniture,Artist Fashion,3051.48,1,0.12,-404.24
+75,ORD00075,23-03-2026,25-03-2026,Amber Ramsey,Home Office,Chennai,Beauty,Check Beauty,2007.36,5,0.35,103.48
+76,ORD00076,06-06-2025,08-06-2025,Jason Gonzalez,Home Office,Hyderabad,Electronics,Cut Beauty,1112.64,2,0.09,234.02
+77,ORD00077,14-08-2024,21-08-2024,Jenny Baker,Home Office,Delhi,Fashion,Drop Electronics,4349.46,1,0.12,-710.08
+78,ORD00078,24-02-2026,25-02-2026,Joshua Nguyen,Home Office,Bangalore,Fashion,Medical Beauty,6343.54,6,0.26,634
+79,ORD00079,01-04-2025,06-04-2025,Anthony Castillo,Home Office,Pune,Electronics,Group Fashion,431.41,1,0.22,-54.56
+80,ORD00080,15-08-2024,20-08-2024,Frederick Wilkerson,Home Office,Delhi,Furniture,Soon Furniture,4067.66,4,0.17,945.07
+81,ORD00081,15-06-2025,18-06-2025,Wanda Elliott,Home Office,Mumbai,Beauty,Effect Beauty,5555.55,6,0.13,946.24
+82,ORD00082,02-02-2025,07-02-2025,Kimberly Riley,Corporate,Bangalore,Electronics,Senior Grocery,6757.21,7,0.1,1415.39
+83,ORD00083,28-08-2025,31-08-2025,Maria Lamb,Corporate,Pune,Furniture,Vote Fashion,4279.89,5,0.18,437.57
+84,ORD00084,21-07-2024,27-07-2024,John Friedman,Home Office,Chennai,Grocery,Out Electronics,6013.22,1,0.45,-530.82
+85,ORD00085,08-05-2024,13-05-2024,Mr. John Moreno,Home Office,Delhi,Grocery,Perhaps Furniture,4022.6,5,0.14,-669.04
+86,ORD00086,17-11-2025,21-11-2025,Kendra Mcgrath,Consumer,Pune,Grocery,Daughter Furniture,8839.08,8,0.04,-388.32
+87,ORD00087,26-07-2024,29-07-2024,Robert Brady,Home Office,Pune,Beauty,Me Furniture,6626.06,1,0.03,-379.87
+88,ORD00088,27-09-2025,03-10-2025,Diana Long,Home Office,Bangalore,Beauty,Certainly Electronics,9353.85,2,0.47,3001.98
+89,ORD00089,07-09-2025,11-09-2025,Bonnie Ray,Corporate,Hyderabad,Furniture,Board Beauty,9389.95,4,0.14,1410.7
+90,ORD00090,18-02-2026,24-02-2026,Daniel Mcclain,Consumer,Delhi,Fashion,Specific Beauty,3327.46,7,0.18,302.1
+91,ORD00091,13-12-2025,15-12-2025,Alicia Sutton,Consumer,Bangalore,Fashion,Get Fashion,8453.26,8,0.1,1430.26
+92,ORD00092,17-03-2026,18-03-2026,Kevin Fuller,Home Office,Pune,Furniture,Almost Grocery,1761.13,10,0.12,-98.75
+93,ORD00093,18-11-2024,24-11-2024,Alexandra Garcia,Corporate,Pune,Grocery,Continue Beauty,9173.67,3,0.41,1863.32
+94,ORD00094,25-01-2026,28-01-2026,Anna Doyle,Corporate,Delhi,Beauty,During Fashion,9309.06,1,0.21,1785.64
+95,ORD00095,12-08-2025,18-08-2025,Carly Barker,Corporate,Pune,Fashion,Successful Furniture,340.22,6,0.37,103.08
+96,ORD00096,22-09-2025,26-09-2025,David Ball,Home Office,Hyderabad,Grocery,Example Electronics,4310.52,6,0.09,1171.62
+97,ORD00097,13-05-2025,18-05-2025,Sheila Smith,Home Office,Mumbai,Electronics,Event Beauty,5082.52,4,0.29,-46.77
+98,ORD00098,10-07-2025,17-07-2025,Vanessa Brown,Corporate,Bangalore,Electronics,Space Beauty,9915.26,2,0.11,3269.5
+99,ORD00099,15-04-2025,22-04-2025,Alicia Pearson,Home Office,Delhi,Grocery,Particular Grocery,6159.48,9,0.06,1032.24
+100,ORD00100,29-06-2025,05-07-2025,Katrina Bailey,Corporate,Pune,Fashion,Just Beauty,7249.09,9,0.43,990.98
+101,ORD00101,13-09-2025,18-09-2025,Eric Graves,Consumer,Hyderabad,Grocery,Four Furniture,931.23,4,0.16,-47.48
+102,ORD00102,17-03-2026,24-03-2026,Rachel Williams DDS,Corporate,Hyderabad,Furniture,Charge Fashion,2061.95,4,0.5,-195.8
+103,ORD00103,29-04-2025,06-05-2025,Matthew Hill,Corporate,Hyderabad,Fashion,Mission Beauty,8719.7,6,0.03,-81.92
+104,ORD00104,04-12-2025,05-12-2025,Amber Rodriguez,Consumer,Bangalore,Fashion,Generation Beauty,9256.38,2,0.35,-560.43
+105,ORD00105,27-11-2024,01-12-2024,Antonio Stone,Corporate,Delhi,Grocery,Report Fashion,5621.83,8,0.44,-395.54
+106,ORD00106,03-01-2026,08-01-2026,Erin Stafford,Consumer,Chennai,Fashion,Decade Fashion,7744.63,4,0.14,1406.3
+107,ORD00107,23-04-2025,24-04-2025,Eric Nelson,Consumer,Mumbai,Fashion,Top Electronics,2825.69,10,0.37,202.17
+108,ORD00108,02-03-2026,04-03-2026,David Herring,Home Office,Pune,Electronics,Major Beauty,2734.41,10,0.28,915.74
+109,ORD00109,12-09-2024,18-09-2024,Amanda Schultz,Home Office,Bangalore,Beauty,Everybody Fashion,1391.63,1,0.27,414.05
+110,ORD00110,12-06-2025,19-06-2025,Douglas Green,Consumer,Hyderabad,Grocery,Send Grocery,6942.8,8,0.09,680.4
+111,ORD00111,12-05-2025,17-05-2025,Craig Nguyen,Corporate,Bangalore,Fashion,Save Grocery,4382.71,10,0.31,1190.82
+112,ORD00112,31-10-2024,04-11-2024,Rachel Turner,Home Office,Bangalore,Beauty,Support Grocery,7176.22,9,0.19,2034.03
+113,ORD00113,04-08-2025,10-08-2025,Dylan Mcintosh,Corporate,Chennai,Fashion,Really Fashion,5991.24,9,0.3,1629.2
+114,ORD00114,15-03-2026,21-03-2026,Timothy Fields,Home Office,Bangalore,Furniture,Begin Furniture,7169.45,10,0.32,718.8
+115,ORD00115,04-04-2025,10-04-2025,Bethany Garcia,Home Office,Pune,Beauty,Successful Furniture,8340.93,10,0.31,938
+116,ORD00116,16-12-2024,21-12-2024,Danielle Martin,Home Office,Delhi,Beauty,Federal Grocery,6699.17,5,0.1,1054.44
+117,ORD00117,19-08-2025,21-08-2025,Jeremy Mcdonald,Home Office,Bangalore,Beauty,Standard Grocery,1695.94,10,0.15,-194.58
+118,ORD00118,24-01-2025,26-01-2025,Christy Dominguez,Home Office,Mumbai,Furniture,Month Fashion,712.62,10,0.25,120.08
+119,ORD00119,25-12-2025,26-12-2025,Caroline Johnson,Home Office,Pune,Beauty,Small Electronics,2808.32,7,0.09,-501.11
+120,ORD00120,06-04-2026,12-04-2026,Stephanie Williams,Home Office,Hyderabad,Beauty,Receive Electronics,9755.84,5,0.36,-1193.72
+121,ORD00121,19-12-2025,20-12-2025,Erica Burton,Home Office,Pune,Beauty,Forget Grocery,4170.95,9,0.2,-715.27
+122,ORD00122,21-03-2026,23-03-2026,William Gonzales,Consumer,Bangalore,Furniture,Feeling Furniture,2577.49,5,0.04,-433.48
+123,ORD00123,14-10-2024,16-10-2024,Angela Edwards,Consumer,Pune,Beauty,Blue Fashion,3598.91,6,0.28,426.02
+124,ORD00124,02-05-2025,03-05-2025,Vincent Chandler,Corporate,Mumbai,Beauty,Mouth Beauty,9737.48,5,0.29,-1736.92
+125,ORD00125,07-05-2025,11-05-2025,Karen Clark,Home Office,Chennai,Electronics,Respond Electronics,8106.99,3,0.21,-516.23
+126,ORD00126,09-08-2024,12-08-2024,Yolanda Clark,Corporate,Hyderabad,Furniture,Where Beauty,2768.21,10,0.45,632.33
+127,ORD00127,18-10-2024,20-10-2024,Wanda Johnson,Corporate,Bangalore,Electronics,Citizen Beauty,2758.06,4,0.42,484.62
+128,ORD00128,22-06-2024,27-06-2024,Kristen Yu,Home Office,Bangalore,Furniture,Second Grocery,3157.42,4,0.28,788.48
+129,ORD00129,21-02-2025,22-02-2025,Jerry Sherman,Home Office,Bangalore,Beauty,Building Grocery,3401.99,4,0.38,259.94
+130,ORD00130,17-04-2025,23-04-2025,Joseph Taylor,Corporate,Pune,Fashion,Somebody Fashion,2292.89,4,0.29,771.86
+131,ORD00131,21-07-2025,22-07-2025,Alicia Lewis,Consumer,Mumbai,Fashion,Plan Furniture,6880.19,6,0.08,300.03
+132,ORD00132,24-08-2025,28-08-2025,Scott Moore,Consumer,Mumbai,Electronics,That Furniture,6805.34,10,0.04,2360.43
+133,ORD00133,31-05-2025,02-06-2025,Larry Rocha,Home Office,Chennai,Electronics,Take Beauty,6357.86,4,0.38,1761.47
+134,ORD00134,01-11-2025,07-11-2025,Emily Barajas,Home Office,Bangalore,Grocery,Home Fashion,2121,1,0.12,34.83
+135,ORD00135,29-10-2024,01-11-2024,Andrew Meyer,Home Office,Pune,Fashion,Ground Fashion,1315.17,9,0.32,184.48
+136,ORD00136,15-01-2026,19-01-2026,Tracy Mccoy,Corporate,Mumbai,Furniture,Recently Fashion,8745,3,0.45,-1719.69
+137,ORD00137,30-04-2025,05-05-2025,Taylor Romero,Consumer,Pune,Electronics,Organization Beauty,5807.24,8,0.03,-821.23
+138,ORD00138,03-05-2025,06-05-2025,Kristin Nicholson,Home Office,Bangalore,Fashion,Better Electronics,7435.18,1,0.45,-208.62
+139,ORD00139,15-05-2025,20-05-2025,Robin Kelly,Corporate,Chennai,Fashion,Room Beauty,5508.35,6,0.02,-696.78
+140,ORD00140,12-12-2024,13-12-2024,James Martin,Home Office,Bangalore,Fashion,Space Fashion,9308.59,9,0.38,313.96
+141,ORD00141,09-07-2025,14-07-2025,Russell Fernandez,Consumer,Delhi,Fashion,Up Grocery,8704.44,1,0.27,489.74
+142,ORD00142,24-11-2024,25-11-2024,Daniel Myers,Home Office,Mumbai,Furniture,Class Electronics,6949.97,8,0.08,1790.1
+143,ORD00143,27-06-2025,03-07-2025,Luke Henderson,Home Office,Delhi,Grocery,Cut Grocery,6196.2,10,0.45,161.21
+144,ORD00144,29-10-2025,02-11-2025,Rebecca Bailey,Home Office,Bangalore,Electronics,Office Beauty,7523.12,10,0.44,1610.88
+145,ORD00145,09-08-2025,11-08-2025,Jeremy Jones,Corporate,Bangalore,Electronics,Type Electronics,2371.18,8,0.31,-309.13
+146,ORD00146,30-05-2024,03-06-2024,Todd Jones,Consumer,Pune,Beauty,Receive Fashion,1581.82,9,0.42,492.13
+147,ORD00147,31-01-2025,03-02-2025,Nancy Cisneros,Consumer,Chennai,Furniture,Option Beauty,2593.48,7,0.08,-383.52
+148,ORD00148,17-03-2025,20-03-2025,Steven Porter DVM,Corporate,Mumbai,Grocery,Measure Grocery,4995.8,3,0.31,1476.36
+149,ORD00149,12-07-2024,19-07-2024,Jennifer Johnson,Consumer,Hyderabad,Fashion,Civil Furniture,6913.38,6,0.37,-273.03
+150,ORD00150,05-01-2025,08-01-2025,Sarah Avila,Corporate,Bangalore,Electronics,Side Beauty,9254.28,5,0.18,-1131.12
+151,ORD00151,24-09-2025,27-09-2025,Heather Greene,Corporate,Hyderabad,Electronics,Close Fashion,5456.52,1,0.37,650.83
+152,ORD00152,27-09-2025,02-10-2025,Robert Salinas,Home Office,Bangalore,Electronics,Hold Furniture,5277.66,9,0.28,1687.31
+153,ORD00153,26-05-2025,27-05-2025,Erica Freeman,Corporate,Pune,Electronics,Foreign Furniture,7873.14,1,0.48,2504.5
+154,ORD00154,09-05-2024,16-05-2024,Maria Morris,Corporate,Hyderabad,Fashion,Free Electronics,4089.65,9,0.23,12.3
+155,ORD00155,02-04-2025,05-04-2025,Molly Blanchard,Home Office,Chennai,Fashion,Cold Beauty,6790.44,4,0.3,-1182.95
+156,ORD00156,07-11-2025,13-11-2025,Brenda Davis,Corporate,Chennai,Beauty,Few Furniture,2955.16,2,0.22,373.94
+157,ORD00157,03-01-2025,07-01-2025,James Hurley,Corporate,Bangalore,Electronics,General Electronics,6627.87,10,0.21,-567.84
+158,ORD00158,29-04-2026,03-05-2026,Nicole Brock,Corporate,Hyderabad,Furniture,Him Grocery,9098.09,2,0.09,2977.89
+159,ORD00159,25-01-2026,27-01-2026,Anthony Gilbert,Consumer,Mumbai,Grocery,Small Grocery,2955.71,4,0.1,39.1
+160,ORD00160,15-08-2024,20-08-2024,David Griffith,Consumer,Bangalore,Fashion,Soldier Furniture,7067.47,5,0,685.33
+161,ORD00161,29-01-2026,04-02-2026,Julie Richardson,Home Office,Chennai,Grocery,Mission Electronics,2897.85,3,0.3,562.99
+162,ORD00162,20-05-2025,22-05-2025,Theresa Johnson,Corporate,Chennai,Fashion,Could Grocery,8675.85,10,0.36,2454.08
+163,ORD00163,19-12-2024,23-12-2024,William Reed,Home Office,Mumbai,Electronics,Another Furniture,8038.89,10,0.05,653.79
+164,ORD00164,21-10-2024,27-10-2024,Casey Blair,Consumer,Bangalore,Electronics,Citizen Beauty,2075.4,7,0.2,511.84
+165,ORD00165,04-03-2025,07-03-2025,Lauren Cochran,Corporate,Chennai,Electronics,Defense Grocery,5195.46,5,0.18,-725.83
+166,ORD00166,16-02-2025,23-02-2025,Kenneth Cole,Consumer,Hyderabad,Electronics,Wall Grocery,4985.38,6,0.09,-312.46
+167,ORD00167,06-12-2025,08-12-2025,Ronald Berg,Consumer,Delhi,Electronics,Development Fashion,7146.6,7,0.42,-48.6
+168,ORD00168,01-07-2024,07-07-2024,Emily Santos,Corporate,Hyderabad,Beauty,Example Beauty,2846.73,7,0.28,917.07
+169,ORD00169,23-08-2025,25-08-2025,Courtney Moore,Consumer,Pune,Beauty,Game Furniture,2916.25,10,0.08,-311.55
+170,ORD00170,03-03-2025,04-03-2025,Mr. Robert Hicks,Consumer,Hyderabad,Electronics,Small Beauty,7766.68,8,0.33,-687.39
+171,ORD00171,15-11-2025,19-11-2025,Jacqueline Mercado,Corporate,Mumbai,Electronics,They Beauty,8920.5,5,0.09,2040.8
+172,ORD00172,08-03-2026,13-03-2026,Michael Savage,Corporate,Mumbai,Beauty,Suddenly Grocery,1137.84,4,0.3,240.6
+173,ORD00173,15-10-2025,22-10-2025,Daniel Wilson,Home Office,Delhi,Furniture,Alone Beauty,4281.01,4,0.17,1243.81
+174,ORD00174,01-11-2025,02-11-2025,Kimberly Mcgrath,Corporate,Bangalore,Beauty,Staff Furniture,3996.74,5,0.29,1302.71
+175,ORD00175,11-09-2025,14-09-2025,Kristina Estrada,Home Office,Delhi,Furniture,Environmental Beauty,4426.41,9,0.05,-643.7
+176,ORD00176,01-11-2024,03-11-2024,Amanda White,Consumer,Chennai,Beauty,Remember Beauty,1610.98,7,0.42,-134.74
+177,ORD00177,11-05-2024,13-05-2024,Sarah Gray,Corporate,Mumbai,Fashion,Middle Fashion,2150.51,5,0.46,244.53
+178,ORD00178,19-11-2024,23-11-2024,Karl Garcia,Consumer,Bangalore,Grocery,Everybody Beauty,7768.89,5,0.13,2664.08
+179,ORD00179,16-10-2024,20-10-2024,Stacey Stewart,Consumer,Delhi,Grocery,Tree Electronics,1453.18,8,0.02,105.74
+180,ORD00180,14-09-2025,15-09-2025,Joshua Jones,Consumer,Pune,Beauty,Cut Fashion,8425.35,10,0.15,1586.55
+181,ORD00181,10-08-2025,17-08-2025,Joshua Krause,Consumer,Mumbai,Beauty,Decide Fashion,5262.76,2,0.15,549.22
+182,ORD00182,13-01-2026,18-01-2026,Emily Williams,Home Office,Mumbai,Fashion,Account Fashion,2724.65,3,0.14,-520.23
+183,ORD00183,29-05-2024,05-06-2024,Jenny Johnson,Consumer,Chennai,Electronics,Believe Grocery,6341.12,5,0.19,-802.94
+184,ORD00184,07-10-2024,13-10-2024,Alyssa Harrell,Home Office,Delhi,Fashion,Grow Beauty,2832.44,7,0.11,-558.43
+185,ORD00185,16-11-2024,17-11-2024,Maria Padilla,Consumer,Delhi,Electronics,Would Beauty,7707.86,8,0.02,2272.87
+186,ORD00186,31-08-2025,02-09-2025,Stacey Phelps,Corporate,Delhi,Electronics,Current Furniture,6281.35,4,0.34,-631.69
+187,ORD00187,29-06-2025,06-07-2025,Christine Bonilla,Corporate,Mumbai,Fashion,Image Furniture,6226.15,10,0.18,791.73
+188,ORD00188,14-06-2025,16-06-2025,Dr. Anthony Miller Jr.,Corporate,Bangalore,Electronics,Theory Grocery,5558.29,6,0.02,185.28
+189,ORD00189,17-09-2025,22-09-2025,Jared Bailey,Corporate,Pune,Furniture,Leader Grocery,9312.87,7,0.46,27.74
+190,ORD00190,14-05-2024,20-05-2024,Robert Pratt,Home Office,Hyderabad,Grocery,Listen Beauty,2215.41,6,0.05,-76.57
+191,ORD00191,11-10-2025,18-10-2025,John Powell,Consumer,Pune,Grocery,Cause Furniture,9187.07,7,0.34,2964.22
+192,ORD00192,14-10-2025,15-10-2025,Mike Clark,Home Office,Bangalore,Furniture,Age Fashion,470.72,3,0.15,103.97
+193,ORD00193,30-04-2025,02-05-2025,Sarah Oliver,Consumer,Chennai,Furniture,Culture Electronics,388.24,10,0.32,-67.81
+194,ORD00194,23-03-2026,25-03-2026,Mr. Carlos Riley,Home Office,Bangalore,Electronics,Type Grocery,2334.85,9,0.02,-284.41
+195,ORD00195,24-09-2025,30-09-2025,Travis Buck,Home Office,Hyderabad,Beauty,Hair Fashion,2555.52,7,0.33,621.31
+196,ORD00196,15-07-2025,18-07-2025,Caleb Brown,Corporate,Mumbai,Beauty,Become Electronics,8102.83,3,0.28,1854.17
+197,ORD00197,22-07-2024,26-07-2024,Daniel Casey,Home Office,Delhi,Electronics,Certain Grocery,1493.85,3,0.17,-108.12
+198,ORD00198,17-12-2025,20-12-2025,Victoria Thomas,Corporate,Pune,Grocery,Policy Electronics,149.38,8,0.22,9.24
+199,ORD00199,10-08-2024,11-08-2024,Hannah Baxter,Corporate,Pune,Grocery,Hard Furniture,8183.9,1,0.16,1908.98
+200,ORD00200,05-07-2024,12-07-2024,Bonnie Garza,Consumer,Chennai,Beauty,Rather Electronics,3564.46,7,0.35,470.58
+201,ORD00201,12-04-2026,19-04-2026,James Briggs,Consumer,Mumbai,Fashion,Her Electronics,9352.13,6,0.32,3118.74
+202,ORD00202,15-05-2024,22-05-2024,Mark Flynn,Consumer,Delhi,Electronics,Feel Furniture,8231.71,5,0.41,1564.26
+203,ORD00203,26-10-2024,28-10-2024,Elizabeth Logan,Home Office,Chennai,Grocery,Individual Beauty,4417.8,2,0.34,797.24
+204,ORD00204,29-09-2024,03-10-2024,Richard Santiago,Home Office,Mumbai,Fashion,Arrive Grocery,3089.69,5,0.3,-7.51
+205,ORD00205,05-04-2026,12-04-2026,Allison Moore,Home Office,Mumbai,Fashion,Class Furniture,6188.94,5,0.27,375.95
+206,ORD00206,27-03-2026,02-04-2026,Amy Rich,Consumer,Pune,Beauty,Manage Beauty,5960.34,2,0.36,477.38
+207,ORD00207,02-06-2024,06-06-2024,Michael Arnold,Consumer,Delhi,Furniture,Me Grocery,370.86,3,0.18,-70.76
+208,ORD00208,11-11-2025,14-11-2025,Steven Christian,Consumer,Delhi,Grocery,History Beauty,3633.03,9,0.22,892.23
+209,ORD00209,25-09-2025,29-09-2025,Gregory Rodriguez,Consumer,Delhi,Beauty,Sometimes Beauty,9871.55,8,0.15,284.85
+210,ORD00210,01-10-2024,08-10-2024,Angela Petersen,Home Office,Bangalore,Beauty,Training Beauty,7832.28,3,0.32,-1153.28
+211,ORD00211,15-09-2025,16-09-2025,Kathleen Cox,Home Office,Mumbai,Fashion,Season Electronics,9595.34,8,0.06,-675.16
+212,ORD00212,21-12-2024,27-12-2024,Joe Anderson,Home Office,Pune,Electronics,Care Furniture,8548.5,4,0.34,861.52
+213,ORD00213,30-10-2025,04-11-2025,David Winters,Corporate,Hyderabad,Electronics,Seek Electronics,2444.65,8,0.2,438.88
+214,ORD00214,19-09-2024,25-09-2024,Christopher Oneill,Home Office,Bangalore,Grocery,Nor Furniture,7995.63,2,0.39,1959.16
+215,ORD00215,07-12-2024,09-12-2024,Samuel Robinson,Corporate,Delhi,Fashion,Attorney Fashion,2077.7,10,0.28,-116.13
+216,ORD00216,20-08-2024,24-08-2024,Amanda Washington,Consumer,Mumbai,Grocery,Spring Fashion,2308.97,4,0.36,341.18
+217,ORD00217,21-02-2026,25-02-2026,Annette Short,Corporate,Pune,Furniture,Like Fashion,5192.87,2,0.39,1445.7
+218,ORD00218,22-11-2024,28-11-2024,Abigail Grimes,Consumer,Mumbai,Grocery,Me Fashion,4678.53,9,0.08,899.28
+219,ORD00219,20-08-2025,22-08-2025,Teresa Wilson,Corporate,Pune,Grocery,Myself Electronics,6122.07,1,0.19,1967.24
+220,ORD00220,13-11-2024,17-11-2024,Carolyn Chavez,Consumer,Pune,Beauty,Just Furniture,3180.42,10,0.43,341.77
+221,ORD00221,31-01-2025,01-02-2025,Jeffrey Rios,Corporate,Delhi,Beauty,Hold Grocery,7400.32,9,0.46,601.24
+222,ORD00222,02-05-2026,06-05-2026,Kevin Savage,Consumer,Hyderabad,Grocery,Spend Furniture,5150.14,10,0.17,1320.58
+223,ORD00223,16-11-2024,17-11-2024,Jacob Taylor,Home Office,Chennai,Furniture,Hotel Beauty,1787.31,2,0.42,359.85
+224,ORD00224,25-02-2025,03-03-2025,Justin Wilson,Corporate,Pune,Grocery,Son Furniture,6184.45,3,0.08,2006.42
+225,ORD00225,14-10-2024,19-10-2024,Michael Stark,Consumer,Bangalore,Beauty,Test Beauty,480.12,2,0.46,43.5
+226,ORD00226,02-12-2024,05-12-2024,Pamela Thomas,Consumer,Mumbai,Beauty,Head Electronics,4483.99,3,0.01,1082.21
+227,ORD00227,05-05-2026,08-05-2026,Glenn Smith,Corporate,Pune,Fashion,Later Electronics,1988.43,9,0.03,556.01
+228,ORD00228,20-02-2026,24-02-2026,Dana Singh,Consumer,Chennai,Fashion,Ball Beauty,8850.71,9,0.27,-506.44
+229,ORD00229,14-05-2024,20-05-2024,Jamie Leblanc,Home Office,Mumbai,Beauty,Institution Furniture,6449.36,5,0.1,455.56
+230,ORD00230,25-07-2024,31-07-2024,Jenna Holder,Consumer,Mumbai,Furniture,Medical Grocery,9454.12,1,0.03,-902.86
+231,ORD00231,15-03-2026,20-03-2026,Gregory Ray,Home Office,Bangalore,Grocery,Born Beauty,1138.22,3,0.23,195.34
+232,ORD00232,21-07-2025,25-07-2025,Marcia Mcpherson,Home Office,Bangalore,Electronics,Mrs Fashion,285.73,10,0.15,-46.44
+233,ORD00233,07-06-2025,12-06-2025,Bianca Scott,Home Office,Hyderabad,Grocery,Control Electronics,162.41,8,0.48,30.61
+234,ORD00234,22-06-2024,25-06-2024,Charles Anderson,Home Office,Mumbai,Furniture,Which Beauty,4251.34,8,0.48,-681.09
+235,ORD00235,24-04-2026,01-05-2026,John Nguyen,Home Office,Hyderabad,Grocery,Expert Grocery,2405.37,5,0.46,776.42
+236,ORD00236,02-05-2025,05-05-2025,Evan Woods,Corporate,Chennai,Beauty,Wonder Beauty,3590.92,3,0.31,-395.92
+237,ORD00237,30-05-2025,06-06-2025,Spencer Gentry,Home Office,Delhi,Beauty,Determine Furniture,6622.8,6,0.46,-288.08
+238,ORD00238,02-10-2024,07-10-2024,Kathleen Fuller,Home Office,Delhi,Grocery,Age Beauty,2219.82,4,0.38,132.53
+239,ORD00239,14-12-2025,17-12-2025,David Briggs,Consumer,Mumbai,Fashion,Material Fashion,6149.17,5,0.38,324.57
+240,ORD00240,21-02-2026,25-02-2026,George Harper,Corporate,Chennai,Furniture,Particularly Furniture,8837.88,6,0.41,2689.19
+241,ORD00241,13-11-2025,16-11-2025,Christopher Frederick,Home Office,Hyderabad,Electronics,Find Grocery,2199.18,5,0.24,-109.68
+242,ORD00242,05-11-2025,11-11-2025,Elizabeth Palmer,Consumer,Hyderabad,Fashion,Catch Electronics,2186.55,1,0.22,418.61
+243,ORD00243,04-06-2025,07-06-2025,Michelle Johnson,Corporate,Hyderabad,Fashion,Week Fashion,8655.69,10,0.29,-1023.78
+244,ORD00244,05-03-2026,08-03-2026,Kevin Hubbard,Home Office,Bangalore,Grocery,Time Fashion,6152,4,0.07,1020.76
+245,ORD00245,23-04-2025,30-04-2025,Scott Braun,Corporate,Hyderabad,Electronics,Sign Fashion,1737.31,3,0.16,-152.69
+246,ORD00246,25-09-2025,27-09-2025,Jennifer Allen,Home Office,Pune,Grocery,Statement Beauty,7694.28,6,0.15,1746.33
+247,ORD00247,19-08-2025,24-08-2025,Cory Alvarado,Corporate,Mumbai,Grocery,Name Electronics,847.62,10,0.34,263.01
+248,ORD00248,13-04-2026,18-04-2026,Derek Long,Corporate,Chennai,Grocery,Million Electronics,3588.75,6,0.13,-373.2
+249,ORD00249,05-12-2025,12-12-2025,Martha Yates,Consumer,Mumbai,Fashion,Never Furniture,5333.57,1,0.07,791.8
+250,ORD00250,27-09-2024,29-09-2024,Sheila Martinez,Home Office,Hyderabad,Grocery,Number Grocery,1070.25,9,0.01,-146.31
+251,ORD00251,29-05-2024,04-06-2024,Ruben Frank,Home Office,Chennai,Beauty,Suffer Furniture,9929.14,9,0.19,-702.02
+252,ORD00252,03-09-2025,06-09-2025,Connie Patterson,Home Office,Pune,Beauty,And Beauty,3774.26,9,0.36,488.72
+253,ORD00253,02-03-2026,04-03-2026,Sara Fleming,Consumer,Hyderabad,Furniture,Know Electronics,8653.01,2,0,-1650.89
+254,ORD00254,27-12-2024,28-12-2024,Michele Reid,Home Office,Bangalore,Fashion,Black Beauty,7187.11,7,0.43,127.12
+255,ORD00255,01-01-2026,04-01-2026,Richard Conway,Home Office,Hyderabad,Grocery,Western Electronics,7159.19,2,0.18,1447.29
+256,ORD00256,16-10-2025,19-10-2025,Jeffrey Pierce,Consumer,Mumbai,Beauty,Send Fashion,9753.58,6,0.28,-456.4
+257,ORD00257,14-02-2026,20-02-2026,Ashley Gallagher,Corporate,Chennai,Electronics,Green Fashion,1958.23,5,0.06,-199.38
+258,ORD00258,06-07-2025,07-07-2025,Gerald Horn,Home Office,Bangalore,Grocery,White Grocery,1535.75,9,0.12,-200.1
+259,ORD00259,28-06-2024,29-06-2024,Carolyn Lopez,Corporate,Mumbai,Grocery,Build Beauty,6258.01,2,0.25,-14.59
+260,ORD00260,10-03-2026,14-03-2026,Crystal Collins,Corporate,Chennai,Fashion,Reduce Furniture,9784.99,8,0.46,3232.39
+261,ORD00261,12-09-2024,17-09-2024,Rebecca Leonard,Home Office,Hyderabad,Fashion,Available Grocery,9647.37,9,0.24,2070.77
+262,ORD00262,26-05-2024,28-05-2024,Amy Rich,Corporate,Hyderabad,Fashion,Lot Furniture,4409.07,6,0.27,232.04
+263,ORD00263,10-12-2024,12-12-2024,Bruce Mills,Corporate,Hyderabad,Electronics,Every Grocery,4481.41,4,0.31,1121.42
+264,ORD00264,23-03-2025,24-03-2025,Jennifer Fields,Home Office,Hyderabad,Electronics,Capital Furniture,2259.66,10,0.49,-423.74
+265,ORD00265,16-08-2025,18-08-2025,Amber Hutchinson,Home Office,Delhi,Electronics,Quite Beauty,6139.17,8,0.25,1538.96
+266,ORD00266,25-03-2026,30-03-2026,Matthew Drake,Corporate,Delhi,Beauty,Success Beauty,6475.68,9,0.22,-626.02
+267,ORD00267,23-07-2025,28-07-2025,Christopher Estrada,Home Office,Chennai,Beauty,Strategy Grocery,6458.46,3,0.34,1312.76
+268,ORD00268,31-10-2024,07-11-2024,Eric Alvarez DDS,Consumer,Hyderabad,Furniture,Ago Beauty,9715,8,0.18,437.29
+269,ORD00269,31-05-2024,01-06-2024,Carlos Smith,Corporate,Hyderabad,Grocery,Season Electronics,4380.3,1,0.17,-43.34
+270,ORD00270,20-07-2024,27-07-2024,Thomas Mason,Home Office,Hyderabad,Electronics,Way Fashion,1616.17,1,0.25,453.16
+271,ORD00271,28-09-2024,03-10-2024,Austin Sullivan,Corporate,Bangalore,Electronics,Manage Furniture,1779.55,1,0.06,-143.59
+272,ORD00272,28-12-2025,30-12-2025,Lisa Johnson,Corporate,Hyderabad,Beauty,All Fashion,5971.29,5,0.39,-856.46
+273,ORD00273,03-11-2024,06-11-2024,Michael Bailey,Corporate,Mumbai,Furniture,Material Grocery,1686.59,9,0.27,175.8
+274,ORD00274,30-09-2024,05-10-2024,Barbara Stanley,Consumer,Pune,Furniture,Project Furniture,3667.78,10,0.2,533.81
+275,ORD00275,08-10-2025,15-10-2025,Jason Blake,Corporate,Bangalore,Fashion,Deep Beauty,257.99,6,0.48,15.76
+276,ORD00276,05-10-2024,07-10-2024,Richard Mckenzie,Home Office,Pune,Furniture,Woman Furniture,9862.06,3,0.41,2991.55
+277,ORD00277,09-08-2025,14-08-2025,Michele Bryant PhD,Corporate,Pune,Fashion,Teacher Beauty,4961.85,8,0.26,-691.21
+278,ORD00278,21-09-2025,22-09-2025,Elizabeth Beck,Home Office,Chennai,Beauty,Skill Beauty,6707.62,10,0.47,-1223.45
+279,ORD00279,07-04-2026,14-04-2026,Miss Jennifer Ramirez DVM,Corporate,Pune,Grocery,Fill Furniture,9822.77,9,0.44,1067.31
+280,ORD00280,17-09-2025,18-09-2025,Krystal Estrada,Corporate,Bangalore,Electronics,Ability Grocery,9214.86,2,0.35,-518.14
+281,ORD00281,10-04-2026,13-04-2026,Vickie Cortez,Corporate,Pune,Fashion,Best Furniture,8501.08,7,0.26,-161
+282,ORD00282,08-07-2024,12-07-2024,Tiffany Chandler,Corporate,Mumbai,Fashion,Name Beauty,5122.7,2,0.48,-238.19
+283,ORD00283,03-02-2025,06-02-2025,Joshua Smith,Corporate,Chennai,Fashion,Pass Grocery,7954.19,10,0,511.81
+284,ORD00284,25-03-2025,01-04-2025,Angel Norman,Corporate,Bangalore,Grocery,About Furniture,196.71,1,0.23,51.91
+285,ORD00285,03-10-2025,07-10-2025,Raven Adams,Consumer,Delhi,Electronics,Produce Beauty,5790.69,9,0.24,801.82
+286,ORD00286,03-11-2024,06-11-2024,Matthew Morris,Home Office,Delhi,Electronics,Before Furniture,9636.31,1,0.09,1351.8
+287,ORD00287,27-09-2025,29-09-2025,Tracy Rodriguez,Home Office,Pune,Electronics,Mrs Furniture,8072.7,5,0.12,1651.36
+288,ORD00288,30-05-2024,03-06-2024,Pedro Hayes,Consumer,Hyderabad,Grocery,Between Beauty,5515.28,8,0.2,-144.95
+289,ORD00289,14-12-2025,20-12-2025,Paul Graham,Corporate,Hyderabad,Grocery,Inside Electronics,4896.95,10,0.39,303.45
+290,ORD00290,14-08-2024,19-08-2024,Evelyn Gonzalez,Consumer,Chennai,Electronics,Father Beauty,2449.85,9,0.38,-217.15
+291,ORD00291,06-07-2024,07-07-2024,Dakota Cervantes,Consumer,Mumbai,Fashion,Most Electronics,9134.94,10,0.43,-1433.76
+292,ORD00292,02-01-2026,09-01-2026,Nicole Hall,Corporate,Delhi,Electronics,Claim Grocery,3375.47,8,0.26,1073.79
+293,ORD00293,08-04-2025,15-04-2025,Miss Breanna Barton,Consumer,Bangalore,Electronics,Left Fashion,9217.84,5,0.15,2392.66
+294,ORD00294,18-04-2026,21-04-2026,Sarah Castaneda,Home Office,Mumbai,Grocery,Debate Beauty,7396.86,5,0.28,1895.76
+295,ORD00295,24-03-2026,30-03-2026,Victoria Alexander DVM,Corporate,Hyderabad,Fashion,Treatment Electronics,4759.87,3,0.17,543.1
+296,ORD00296,10-03-2026,12-03-2026,Mariah Roth,Home Office,Mumbai,Fashion,Class Fashion,831.63,9,0.39,138.9
+297,ORD00297,07-10-2024,13-10-2024,Richard Murray,Corporate,Chennai,Electronics,They Fashion,3226.83,10,0.42,373.93
+298,ORD00298,05-05-2025,11-05-2025,Jason Griffin,Corporate,Chennai,Electronics,Stuff Furniture,829.67,1,0.1,193.18
+299,ORD00299,10-03-2026,11-03-2026,Jeffrey Marshall,Home Office,Pune,Fashion,Test Fashion,3039.4,2,0.26,261.32
+300,ORD00300,15-10-2025,20-10-2025,Gabriel Jensen,Consumer,Bangalore,Beauty,Sure Electronics,4617.05,3,0.1,1517.52
+301,ORD00301,23-07-2024,30-07-2024,Jessica Le,Corporate,Mumbai,Beauty,Grow Beauty,320.75,6,0.41,20.88
+302,ORD00302,12-02-2026,14-02-2026,Cassandra Walker,Home Office,Pune,Beauty,At Furniture,4893.31,6,0.2,-710.38
+303,ORD00303,23-01-2026,28-01-2026,Kimberly Day,Home Office,Bangalore,Electronics,Child Electronics,5119.29,2,0.14,708.72
+304,ORD00304,26-03-2025,28-03-2025,Ronald Grant,Corporate,Hyderabad,Electronics,Hear Furniture,4084.32,6,0.4,547.61
+305,ORD00305,18-01-2025,25-01-2025,Nicholas Gill,Corporate,Chennai,Grocery,Money Furniture,8358.65,9,0.12,1769.54
+306,ORD00306,13-10-2025,19-10-2025,Kenneth Bridges,Home Office,Chennai,Fashion,Across Beauty,7832.84,3,0.24,1192.29
+307,ORD00307,15-08-2024,20-08-2024,Karen Baxter,Corporate,Mumbai,Grocery,Young Electronics,1660.16,5,0.05,-79.13
+308,ORD00308,16-09-2024,23-09-2024,Charlotte Burns,Corporate,Pune,Grocery,Message Beauty,8765.36,2,0.45,-367.43
+309,ORD00309,04-07-2024,07-07-2024,Anne Evans,Home Office,Hyderabad,Furniture,Apply Beauty,7141.62,4,0.4,1391.71
+310,ORD00310,10-08-2025,16-08-2025,Amanda Espinoza,Home Office,Mumbai,Beauty,Land Grocery,7511.53,5,0.28,-1100.77
+311,ORD00311,31-10-2024,07-11-2024,Denise Johnson,Consumer,Chennai,Beauty,Argue Fashion,778.96,5,0.46,-3.57
+312,ORD00312,08-08-2025,13-08-2025,Kirsten Lee,Corporate,Delhi,Grocery,Poor Electronics,4375.64,6,0.08,369.25
+313,ORD00313,26-05-2024,30-05-2024,Amanda Morgan,Corporate,Pune,Beauty,Size Beauty,669.4,3,0.46,15.32
+314,ORD00314,06-01-2025,08-01-2025,Phillip Jordan,Corporate,Delhi,Grocery,Water Grocery,9920.03,2,0.15,9.74
+315,ORD00315,11-10-2025,14-10-2025,Dr. Charles Harvey,Corporate,Delhi,Fashion,Young Grocery,4849.32,8,0.37,-892.32
+316,ORD00316,11-04-2026,14-04-2026,Nicole Little,Consumer,Mumbai,Electronics,Significant Electronics,5146.88,10,0.43,1293.74
+317,ORD00317,15-12-2025,17-12-2025,Sean Kelley,Home Office,Delhi,Electronics,Industry Fashion,964.32,6,0.22,11.59
+318,ORD00318,31-08-2025,01-09-2025,Nicholas Hahn,Consumer,Chennai,Fashion,All Electronics,394.56,5,0.13,137.38
+319,ORD00319,22-05-2024,23-05-2024,Brooke Reyes,Corporate,Pune,Beauty,Least Electronics,882.55,1,0.18,-139.16
+320,ORD00320,09-01-2025,14-01-2025,Emma Barber,Home Office,Pune,Beauty,Stay Fashion,8101.72,7,0.37,-401.63
+321,ORD00321,20-11-2025,27-11-2025,Nancy Smith,Corporate,Pune,Fashion,Whose Furniture,9028.4,5,0.49,-152.41
+322,ORD00322,13-06-2024,14-06-2024,Lynn Parker,Corporate,Delhi,Beauty,Music Furniture,2231.31,3,0.41,-257.36
+323,ORD00323,29-06-2025,04-07-2025,Deborah Hughes,Consumer,Bangalore,Beauty,Work Fashion,3232.77,9,0.34,283.84
+324,ORD00324,02-04-2026,08-04-2026,Shawn Rios,Corporate,Mumbai,Grocery,Cell Furniture,2262.34,6,0.05,-408.54
+325,ORD00325,23-08-2024,29-08-2024,Michael Fox,Consumer,Mumbai,Grocery,Myself Furniture,2878.95,10,0.24,66.77
+326,ORD00326,04-09-2025,06-09-2025,Bradley Adkins,Home Office,Hyderabad,Furniture,Social Grocery,9401.03,10,0.19,481.83
+327,ORD00327,01-07-2024,07-07-2024,Karen Underwood,Corporate,Chennai,Grocery,Full Beauty,7812.52,2,0.3,-206.3
+328,ORD00328,14-11-2025,16-11-2025,Hannah Gordon,Corporate,Mumbai,Fashion,Enough Electronics,403.03,5,0.18,-23.3
+329,ORD00329,02-09-2025,06-09-2025,Garrett Avery,Home Office,Pune,Furniture,About Electronics,6866.63,10,0.33,-1328.92
+330,ORD00330,11-09-2025,13-09-2025,Andrew Mendez MD,Corporate,Hyderabad,Electronics,Record Grocery,5004.67,9,0.2,1136.19
+331,ORD00331,17-06-2024,22-06-2024,Noah Morrison,Corporate,Delhi,Furniture,Generation Furniture,4152.23,1,0.4,143.87
+332,ORD00332,02-07-2025,08-07-2025,Kenneth Estrada,Consumer,Mumbai,Fashion,Them Grocery,4790.82,3,0.06,155.17
+333,ORD00333,17-05-2024,21-05-2024,Jason Miller,Home Office,Delhi,Grocery,Seek Furniture,4956.13,3,0.27,-601.09
+334,ORD00334,10-10-2025,15-10-2025,Jessica Harrison,Corporate,Bangalore,Electronics,Edge Fashion,829.53,8,0.02,108.97
+335,ORD00335,09-07-2024,14-07-2024,Christina Crawford,Consumer,Hyderabad,Electronics,Strong Beauty,7074.22,4,0.08,753.59
+336,ORD00336,30-12-2025,31-12-2025,Kristin Pittman,Home Office,Mumbai,Beauty,Strong Electronics,6621.93,3,0.4,1601.71
+337,ORD00337,03-01-2025,10-01-2025,Larry Glover,Corporate,Mumbai,Furniture,Recognize Fashion,9135.51,4,0.12,-1362.85
+338,ORD00338,19-11-2025,21-11-2025,Chad Novak,Consumer,Hyderabad,Furniture,Couple Beauty,3453.08,7,0.34,229.97
+339,ORD00339,05-07-2025,11-07-2025,Melvin Booker,Home Office,Hyderabad,Furniture,Science Fashion,5679.15,4,0.23,74.23
+340,ORD00340,24-07-2024,26-07-2024,Tom Lutz,Home Office,Pune,Beauty,Happy Furniture,5109.02,4,0.08,1693.84
+341,ORD00341,22-04-2026,26-04-2026,Beverly Vargas,Corporate,Bangalore,Grocery,Stage Electronics,4361.61,9,0.36,1099.89
+342,ORD00342,16-09-2024,22-09-2024,Joshua Coleman,Corporate,Hyderabad,Beauty,Today Beauty,264.66,10,0.36,50.46
+343,ORD00343,03-02-2025,09-02-2025,Savannah Huynh,Consumer,Chennai,Electronics,Set Fashion,553.45,5,0.38,-38.67
+344,ORD00344,28-01-2026,29-01-2026,Michelle Willis,Corporate,Bangalore,Beauty,Gun Grocery,6981.7,10,0.48,1721.54
+345,ORD00345,28-04-2025,02-05-2025,Dustin Baker,Consumer,Hyderabad,Fashion,Minute Electronics,6564.17,10,0.15,907.61
+346,ORD00346,17-02-2026,18-02-2026,Cody Silva,Consumer,Chennai,Fashion,Suffer Electronics,8558.37,8,0.17,-542.89
+347,ORD00347,06-02-2026,08-02-2026,Elizabeth Spence,Home Office,Mumbai,Electronics,Three Furniture,9757.48,7,0.48,2340.83
+348,ORD00348,23-06-2024,25-06-2024,Andrew Simmons,Home Office,Hyderabad,Beauty,Not Electronics,4728.35,7,0.13,914.94
+349,ORD00349,24-01-2025,28-01-2025,Rachel Alvarado,Home Office,Chennai,Electronics,Force Beauty,2419.9,4,0.34,-239.47
+350,ORD00350,04-08-2025,08-08-2025,Todd Cook,Home Office,Mumbai,Electronics,Whether Furniture,1519.9,7,0.37,306.12
+351,ORD00351,30-12-2024,31-12-2024,Robert Johnson,Corporate,Pune,Fashion,Such Beauty,9783.69,9,0.11,-1944.06
+352,ORD00352,06-09-2025,11-09-2025,Jeffrey Lloyd,Home Office,Pune,Beauty,Sign Grocery,5525.3,9,0.01,1481.1
+353,ORD00353,17-10-2025,21-10-2025,Ashley Bowen,Corporate,Pune,Electronics,Measure Electronics,5119.42,7,0.2,-265.83
+354,ORD00354,08-01-2025,12-01-2025,Pamela Murphy MD,Home Office,Chennai,Electronics,Throw Grocery,5535.54,10,0.29,1021.06
+355,ORD00355,07-08-2024,09-08-2024,Daniel Horton,Consumer,Bangalore,Electronics,Rise Electronics,6342.64,7,0.48,1690.64
+356,ORD00356,13-11-2024,17-11-2024,Whitney Hernandez,Home Office,Chennai,Furniture,Floor Grocery,8403.24,1,0.17,-279.12
+357,ORD00357,23-01-2026,30-01-2026,Tina Werner,Consumer,Pune,Electronics,Hand Furniture,4989.52,5,0.22,-227.15
+358,ORD00358,09-01-2026,13-01-2026,Timothy Barnes,Corporate,Mumbai,Beauty,Better Fashion,1909.84,9,0.29,-165.72
+359,ORD00359,28-04-2025,04-05-2025,Kristy Dunlap,Corporate,Pune,Grocery,Several Electronics,7397.4,1,0.42,-376.4
+360,ORD00360,05-02-2025,09-02-2025,Mark Payne,Corporate,Hyderabad,Grocery,Talk Fashion,294.02,7,0.24,-33.29
+361,ORD00361,22-06-2025,25-06-2025,Alyssa Mcguire,Consumer,Pune,Beauty,Avoid Grocery,3631.89,7,0.45,1164.8
+362,ORD00362,12-02-2026,16-02-2026,Deborah Floyd,Consumer,Pune,Beauty,Gun Fashion,2519.53,4,0.48,792.81
+363,ORD00363,11-01-2026,18-01-2026,Antonio Baker,Home Office,Chennai,Furniture,Father Electronics,180.41,6,0.35,35.87
+364,ORD00364,04-10-2024,05-10-2024,Lauren Nelson,Corporate,Delhi,Furniture,Nothing Furniture,9060.15,4,0.47,-714.54
+365,ORD00365,24-05-2025,31-05-2025,Ashley Oliver,Corporate,Chennai,Beauty,Option Grocery,4105.47,3,0.24,110.75
+366,ORD00366,01-09-2025,06-09-2025,Angela Proctor,Consumer,Mumbai,Beauty,More Fashion,1967.69,9,0.21,536.73
+367,ORD00367,09-06-2024,11-06-2024,Michael Hamilton,Consumer,Mumbai,Grocery,One Beauty,8202.1,3,0.41,-1565.26
+368,ORD00368,08-05-2025,10-05-2025,Robert Graham,Consumer,Pune,Grocery,Such Fashion,3069.91,6,0.07,1017.19
+369,ORD00369,09-06-2024,11-06-2024,Jonathan Irwin,Home Office,Pune,Fashion,Player Grocery,7238.62,10,0.19,2316.17
+370,ORD00370,16-04-2026,18-04-2026,Shawn Howell,Corporate,Chennai,Beauty,Industry Beauty,6970.69,4,0.05,2041.12
+371,ORD00371,22-02-2026,01-03-2026,John Martinez,Home Office,Delhi,Fashion,Section Electronics,2303.42,10,0.15,204.73
+372,ORD00372,25-11-2024,01-12-2024,Ashley Rodriguez,Corporate,Bangalore,Electronics,Field Furniture,3271.04,5,0.44,-161.81
+373,ORD00373,24-03-2026,31-03-2026,Madison Moyer,Consumer,Chennai,Electronics,Surface Furniture,3926.28,3,0.32,-280.95
+374,ORD00374,02-07-2024,08-07-2024,Richard Delgado,Consumer,Hyderabad,Electronics,Nothing Electronics,1555.13,8,0.14,-232.53
+375,ORD00375,14-08-2025,17-08-2025,Joann Campbell,Consumer,Delhi,Beauty,Seem Fashion,1160.54,7,0.32,-144.7
+376,ORD00376,21-09-2024,28-09-2024,Justin Mason,Corporate,Delhi,Furniture,Hundred Beauty,8802.25,10,0.17,-1377.54
+377,ORD00377,05-07-2024,12-07-2024,Ashley Nichols,Corporate,Delhi,Beauty,Happen Grocery,6998.39,9,0.16,2434.86
+378,ORD00378,06-04-2025,09-04-2025,Rebecca Parker,Consumer,Pune,Fashion,Less Electronics,2889.16,6,0.18,409.93
+379,ORD00379,03-02-2026,10-02-2026,Richard Dougherty,Corporate,Hyderabad,Grocery,Close Furniture,2906.86,3,0.08,450.4
+380,ORD00380,05-04-2025,06-04-2025,Bryan Waller,Corporate,Bangalore,Electronics,Born Furniture,8370.57,1,0.02,2181.08
+381,ORD00381,08-03-2026,11-03-2026,Sergio Wallace Jr.,Home Office,Bangalore,Furniture,Officer Beauty,219.93,8,0.33,-27.77
+382,ORD00382,17-03-2025,23-03-2025,Jorge Dalton,Home Office,Pune,Fashion,Board Electronics,1831.47,2,0.12,612.24
+383,ORD00383,28-12-2024,29-12-2024,Stephanie Kelley,Consumer,Pune,Furniture,Industry Fashion,6374.62,10,0.38,1702.06
+384,ORD00384,01-06-2024,08-06-2024,Susan Singh,Consumer,Bangalore,Beauty,Person Electronics,6623.81,2,0.13,1552.01
+385,ORD00385,28-03-2025,02-04-2025,Melissa Kelly,Home Office,Delhi,Beauty,Impact Electronics,3307.18,3,0.47,-165.61
+386,ORD00386,16-01-2026,21-01-2026,Melissa Harrison,Consumer,Pune,Fashion,Scene Fashion,3485.15,10,0.23,264.59
+387,ORD00387,23-07-2025,27-07-2025,Alicia Burns MD,Consumer,Pune,Furniture,Meet Electronics,4268.43,1,0.1,1476.65
+388,ORD00388,13-11-2025,17-11-2025,Leonard Smith,Consumer,Bangalore,Grocery,From Electronics,8623.11,3,0.45,-930.28
+389,ORD00389,01-08-2024,07-08-2024,Tammy Hanson,Home Office,Mumbai,Grocery,Yeah Furniture,3487.01,7,0.46,297.13
+390,ORD00390,16-12-2025,20-12-2025,William Wheeler,Corporate,Delhi,Grocery,Summer Furniture,1181.4,10,0.27,211.16
+391,ORD00391,28-02-2026,03-03-2026,Ariana Bolton,Consumer,Hyderabad,Grocery,Customer Grocery,7636.47,7,0.4,1783.79
+392,ORD00392,17-01-2025,18-01-2025,Tracy Williams,Home Office,Delhi,Grocery,Might Grocery,4207.37,7,0.26,-215.65
+393,ORD00393,20-03-2025,27-03-2025,Tina Patel,Corporate,Pune,Furniture,Support Fashion,7514.21,1,0.41,1899.73
+394,ORD00394,04-05-2025,05-05-2025,Nicole Anderson,Home Office,Delhi,Electronics,Beyond Fashion,5913.68,10,0.45,358.34
+395,ORD00395,17-09-2025,22-09-2025,Timothy Acevedo,Consumer,Chennai,Furniture,Country Fashion,7421.01,10,0.02,-180.85
+396,ORD00396,28-08-2025,03-09-2025,Mark Nguyen,Consumer,Bangalore,Furniture,Might Electronics,4208.73,8,0.28,659.02
+397,ORD00397,12-08-2025,14-08-2025,Miguel Hoffman,Corporate,Hyderabad,Fashion,Price Grocery,2126.77,10,0.38,316.1
+398,ORD00398,08-01-2026,13-01-2026,Jose Martin,Home Office,Bangalore,Furniture,Consumer Beauty,7931.02,2,0.07,2678.59
+399,ORD00399,08-04-2026,09-04-2026,Maria Powell,Home Office,Bangalore,Fashion,Baby Grocery,1046.39,3,0.14,286.15
+400,ORD00400,09-03-2026,16-03-2026,Bruce Allen,Corporate,Mumbai,Beauty,Lot Electronics,5961.64,8,0.2,746.26
+401,ORD00401,20-11-2024,27-11-2024,Steve Harrison,Home Office,Delhi,Furniture,Shoulder Electronics,923.11,1,0.02,180.71
+402,ORD00402,03-06-2024,07-06-2024,Christina Hoover,Corporate,Bangalore,Fashion,Town Grocery,6571.32,1,0.41,1144.72
+403,ORD00403,12-01-2025,14-01-2025,John Krueger,Home Office,Mumbai,Grocery,Kitchen Beauty,8367.79,5,0.2,109.76
+404,ORD00404,17-07-2025,24-07-2025,Michael Byrd,Home Office,Mumbai,Beauty,Billion Beauty,5124.46,6,0.18,1220.41
+405,ORD00405,18-09-2025,24-09-2025,Cole Davenport,Home Office,Mumbai,Beauty,Fund Furniture,4553.39,5,0.46,-788.06
+406,ORD00406,07-07-2025,11-07-2025,Austin Hickman,Corporate,Chennai,Fashion,Perform Furniture,4873.1,6,0.09,-382.26
+407,ORD00407,22-11-2025,24-11-2025,Dr. Steven Page,Corporate,Bangalore,Electronics,Lead Furniture,9946.08,4,0.43,2377.18
+408,ORD00408,06-10-2025,11-10-2025,Amy Bautista,Consumer,Chennai,Beauty,Left Grocery,7008.57,8,0.22,130.89
+409,ORD00409,15-12-2024,21-12-2024,Jennifer Russell,Corporate,Mumbai,Beauty,Seat Electronics,7623.47,6,0.3,-667.07
+410,ORD00410,02-12-2024,05-12-2024,Connor Buchanan,Corporate,Pune,Fashion,Determine Furniture,1193.89,10,0.34,-204.91
+411,ORD00411,28-10-2025,31-10-2025,Carmen Johnson,Corporate,Chennai,Grocery,Firm Furniture,7160.61,4,0.1,1962.55
+412,ORD00412,09-06-2024,11-06-2024,Joseph Cain V,Home Office,Hyderabad,Grocery,Quality Electronics,6847.34,6,0.25,1235.03
+413,ORD00413,30-11-2025,01-12-2025,Nicole Blevins,Home Office,Chennai,Electronics,Age Grocery,3161.05,1,0.28,-206.13
+414,ORD00414,01-10-2025,04-10-2025,Michael Lynch,Consumer,Pune,Furniture,Quite Grocery,1816.53,6,0.14,-183.57
+415,ORD00415,30-04-2025,02-05-2025,Charles Daniels,Consumer,Delhi,Grocery,Particular Beauty,539.31,4,0.1,2.04
+416,ORD00416,10-06-2024,14-06-2024,Monica Floyd,Home Office,Hyderabad,Furniture,Already Grocery,1025.22,9,0.06,181.69
+417,ORD00417,15-12-2024,19-12-2024,Jennifer Griffin,Consumer,Mumbai,Fashion,Service Beauty,7388.65,5,0.41,2146.17
+418,ORD00418,17-03-2026,21-03-2026,Luis Gonzales,Home Office,Hyderabad,Fashion,Require Electronics,9828.76,1,0.43,667.08
+419,ORD00419,18-01-2026,25-01-2026,Jessica Banks,Corporate,Delhi,Electronics,Fine Electronics,9023.53,5,0.37,1639.33
+420,ORD00420,15-01-2025,19-01-2025,Regina Schneider,Home Office,Chennai,Grocery,Gas Electronics,5616.08,10,0.05,-860.82
+421,ORD00421,10-03-2026,11-03-2026,Monica Robinson,Corporate,Pune,Beauty,Expect Grocery,1648.8,6,0.11,-75.72
+422,ORD00422,30-08-2024,06-09-2024,James Odonnell,Corporate,Pune,Beauty,Hard Fashion,6467.24,3,0.38,376.94
+423,ORD00423,14-11-2024,15-11-2024,Jeffery Chavez,Corporate,Mumbai,Furniture,Letter Furniture,7720.04,1,0.14,-1135.85
+424,ORD00424,31-10-2025,04-11-2025,Darius Gomez MD,Consumer,Bangalore,Grocery,Law Furniture,5496.75,7,0.28,1272.07
+425,ORD00425,17-03-2026,24-03-2026,Daniel Sparks,Consumer,Chennai,Furniture,Authority Beauty,3036.82,8,0.06,587.07
+426,ORD00426,21-02-2026,26-02-2026,Carlos Frank,Home Office,Bangalore,Grocery,Thousand Grocery,8781.45,1,0.19,-616.57
+427,ORD00427,04-10-2025,07-10-2025,Ronald Reeves,Consumer,Chennai,Beauty,Interesting Beauty,5537.94,1,0.2,1543.28
+428,ORD00428,01-03-2025,08-03-2025,Samantha Fields,Corporate,Chennai,Furniture,Center Grocery,5056.36,6,0.25,137.41
+429,ORD00429,08-03-2026,15-03-2026,Jordan Johnson,Home Office,Bangalore,Furniture,Until Beauty,2919.63,4,0.14,-162.46
+430,ORD00430,25-01-2025,30-01-2025,Steven Adams,Corporate,Hyderabad,Beauty,Skin Beauty,1195.53,1,0.02,-217.5
+431,ORD00431,15-09-2024,16-09-2024,Daniel Pearson,Home Office,Bangalore,Fashion,Wall Electronics,4502.55,3,0.44,394.99
+432,ORD00432,25-10-2024,29-10-2024,Daniel Evans,Home Office,Pune,Electronics,Mother Electronics,7913.39,1,0.31,1741.01
+433,ORD00433,11-07-2024,14-07-2024,Kevin Ramirez,Consumer,Hyderabad,Grocery,Wall Grocery,296.65,10,0.1,-42.45
+434,ORD00434,06-01-2025,07-01-2025,Holly Gordon,Consumer,Pune,Electronics,Traditional Fashion,5997.32,8,0.47,-715.99
+435,ORD00435,05-07-2024,09-07-2024,Kelly Kelly,Home Office,Delhi,Electronics,According Furniture,7676.63,7,0.36,156.29
+436,ORD00436,29-11-2025,06-12-2025,Daryl Rivera,Corporate,Mumbai,Furniture,System Fashion,3375.75,9,0.45,105.25
+437,ORD00437,29-09-2024,02-10-2024,Nichole Smith,Home Office,Bangalore,Electronics,Gun Beauty,3131.58,1,0.5,299.15
+438,ORD00438,27-10-2025,31-10-2025,Crystal Reyes,Corporate,Mumbai,Grocery,Mouth Grocery,9438.6,5,0.05,-1510.99
+439,ORD00439,25-12-2025,27-12-2025,David Fitzgerald,Home Office,Hyderabad,Electronics,Together Furniture,9976.93,3,0.4,480.59
+440,ORD00440,16-03-2025,20-03-2025,Scott Alexander,Corporate,Delhi,Fashion,Policy Fashion,9100.86,2,0.42,-1393.23
+441,ORD00441,05-11-2025,10-11-2025,Ashley Flores,Consumer,Chennai,Electronics,Three Grocery,1945.16,7,0.48,473.37
+442,ORD00442,26-12-2024,28-12-2024,Sarah Garcia,Home Office,Delhi,Fashion,Somebody Fashion,7020.07,2,0.32,-937.77
+443,ORD00443,26-07-2025,01-08-2025,Christopher Hart,Consumer,Mumbai,Grocery,Father Fashion,7695.93,7,0.39,-124.96
+444,ORD00444,03-01-2025,06-01-2025,Scott Weaver,Consumer,Bangalore,Grocery,Help Electronics,1872.69,8,0.15,-297.55
+445,ORD00445,03-02-2026,07-02-2026,Jacob Rogers,Corporate,Chennai,Furniture,Thus Grocery,9477.94,4,0.29,-1573.35
+446,ORD00446,28-12-2025,02-01-2026,Veronica Chang,Home Office,Hyderabad,Beauty,Tough Electronics,1373.56,3,0.43,179.21
+447,ORD00447,16-01-2025,19-01-2025,James Sanders,Consumer,Hyderabad,Beauty,Thus Grocery,993.38,6,0.22,173.04
+448,ORD00448,19-02-2026,25-02-2026,Sean White,Home Office,Bangalore,Furniture,Woman Beauty,145.68,7,0.13,38.14
+449,ORD00449,04-08-2024,08-08-2024,Jose Green,Consumer,Delhi,Grocery,General Furniture,8403.33,1,0.25,-846.84
+450,ORD00450,06-05-2025,12-05-2025,Randy Koch,Consumer,Hyderabad,Grocery,Describe Electronics,9352.85,7,0.17,211.54
+451,ORD00451,08-10-2024,12-10-2024,Christopher Ware,Corporate,Delhi,Electronics,Body Beauty,856.46,3,0.43,166.2
+452,ORD00452,05-10-2024,10-10-2024,Jordan Gonzalez,Corporate,Pune,Furniture,Rather Electronics,8651.13,9,0.12,-1699.31
+453,ORD00453,28-07-2025,02-08-2025,Nancy Grant,Consumer,Mumbai,Beauty,Ground Beauty,7790.51,10,0.44,2564.23
+454,ORD00454,16-02-2025,19-02-2025,Shelley Campos,Consumer,Mumbai,Electronics,Production Grocery,8248.32,3,0,2229.91
+455,ORD00455,20-03-2026,27-03-2026,Vanessa Gonzalez,Consumer,Delhi,Grocery,Democratic Electronics,3254.27,2,0.2,65.65
+456,ORD00456,13-04-2026,14-04-2026,David Winters,Home Office,Chennai,Grocery,Report Fashion,3182.31,4,0.22,195.39
+457,ORD00457,20-09-2024,24-09-2024,Rebecca Collins,Consumer,Chennai,Fashion,Party Fashion,5812.3,3,0.37,912.79
+458,ORD00458,24-12-2024,29-12-2024,Kyle Graham,Corporate,Delhi,Furniture,List Furniture,4797.08,6,0.47,1605.39
+459,ORD00459,01-02-2025,02-02-2025,Jill Lloyd,Corporate,Chennai,Furniture,Phone Electronics,2118.23,10,0.37,397.03
+460,ORD00460,18-10-2025,24-10-2025,Nathaniel Mccall,Consumer,Bangalore,Beauty,Season Furniture,5148.4,6,0.32,-853.37
+461,ORD00461,30-10-2025,03-11-2025,Jaclyn Rogers,Home Office,Chennai,Electronics,Back Furniture,4125.4,2,0.06,-749.81
+462,ORD00462,15-08-2024,18-08-2024,Arthur Rodriguez,Corporate,Hyderabad,Fashion,Hear Grocery,6000.26,8,0.42,574.99
+463,ORD00463,18-12-2025,24-12-2025,Willie Lopez,Consumer,Bangalore,Beauty,Nature Furniture,2406.43,8,0.32,28.56
+464,ORD00464,04-02-2026,09-02-2026,Joe Anderson,Home Office,Hyderabad,Furniture,Suggest Beauty,7228.55,4,0.01,2069.24
+465,ORD00465,19-01-2026,20-01-2026,Chase Walker,Home Office,Mumbai,Electronics,Off Grocery,6921.05,6,0.33,-925.54
+466,ORD00466,20-11-2025,26-11-2025,Anne Robertson,Home Office,Hyderabad,Grocery,Western Furniture,2204.95,7,0.02,474.05
+467,ORD00467,17-04-2026,24-04-2026,Julie Clements,Consumer,Chennai,Grocery,Make Furniture,3244.43,6,0.18,-48.35
+468,ORD00468,14-04-2026,16-04-2026,Vincent Summers,Corporate,Bangalore,Furniture,Check Grocery,9743.2,2,0.43,2577.51
+469,ORD00469,27-11-2025,04-12-2025,Stephanie Alvarez,Corporate,Pune,Furniture,Institution Beauty,8269.82,9,0.23,168.42
+470,ORD00470,19-01-2025,22-01-2025,Jeffrey Ramsey,Consumer,Hyderabad,Grocery,Leave Beauty,7363.16,6,0.41,2489.76
+471,ORD00471,12-05-2024,14-05-2024,Savannah Bell,Home Office,Bangalore,Grocery,Big Fashion,867.26,9,0.2,289.12
+472,ORD00472,20-09-2025,26-09-2025,Jacob Collins,Corporate,Delhi,Furniture,Human Fashion,6642.76,5,0.04,-900.15
+473,ORD00473,02-06-2024,09-06-2024,Cynthia Bell,Consumer,Chennai,Beauty,Force Fashion,3151.05,1,0.48,978.38
+474,ORD00474,26-01-2025,29-01-2025,Alan Graves,Consumer,Delhi,Furniture,Great Electronics,1740.21,3,0.03,-267.39
+475,ORD00475,21-02-2026,23-02-2026,Melissa Taylor,Consumer,Chennai,Electronics,Maintain Electronics,2572.87,10,0.2,892.45
+476,ORD00476,24-05-2025,27-05-2025,Meredith Velazquez,Corporate,Chennai,Electronics,Stock Beauty,9147.67,7,0.26,2745.89
+477,ORD00477,14-07-2024,19-07-2024,Amanda Cunningham,Corporate,Chennai,Grocery,Guess Fashion,6220.21,10,0.44,1001.12
+478,ORD00478,28-09-2024,05-10-2024,Marco Duncan,Consumer,Delhi,Fashion,Would Grocery,5695.98,7,0.19,-747.26
+479,ORD00479,10-04-2025,11-04-2025,Chad Gonzalez,Corporate,Pune,Electronics,Door Furniture,5357.28,1,0.01,-966.23
+480,ORD00480,11-10-2024,12-10-2024,Dr. Teresa Williams,Consumer,Bangalore,Fashion,Would Electronics,8112.88,2,0.3,2335.4
+481,ORD00481,18-03-2025,20-03-2025,Joanne Castro,Consumer,Chennai,Grocery,Trip Grocery,5744.38,1,0.39,-583.06
+482,ORD00482,26-10-2024,29-10-2024,Kirsten Morris,Corporate,Mumbai,Beauty,Form Fashion,472.63,8,0.09,-9.04
+483,ORD00483,07-10-2025,10-10-2025,Chase May,Consumer,Delhi,Grocery,Skill Beauty,435.23,1,0.05,97.95
+484,ORD00484,31-10-2025,04-11-2025,Chelsea Sanchez,Corporate,Chennai,Electronics,Hundred Beauty,8767.25,8,0.3,-143.62
+485,ORD00485,19-08-2024,20-08-2024,Jacob Shannon,Consumer,Mumbai,Grocery,Glass Grocery,5988.78,5,0.42,609.28
+486,ORD00486,27-01-2026,31-01-2026,Jake Johnston,Corporate,Pune,Furniture,A Furniture,8003.64,2,0.3,1866.05
+487,ORD00487,14-03-2026,15-03-2026,Roger Hines,Corporate,Pune,Grocery,Tend Beauty,2705.79,7,0.48,268.19
+488,ORD00488,05-03-2026,10-03-2026,Crystal Reynolds,Corporate,Delhi,Furniture,Trial Electronics,9397.7,7,0,3050.75
+489,ORD00489,15-12-2025,19-12-2025,Chad Pena,Corporate,Mumbai,Fashion,Sing Fashion,8292.91,4,0.12,-418.49
+490,ORD00490,09-04-2026,13-04-2026,Patricia Shah,Consumer,Bangalore,Electronics,Candidate Furniture,6985.95,7,0.09,795.67
+491,ORD00491,01-02-2026,02-02-2026,Samuel Bowman,Home Office,Bangalore,Beauty,With Beauty,2147.69,9,0.29,548.86
+492,ORD00492,28-07-2025,31-07-2025,Jake Snow,Home Office,Mumbai,Furniture,Wrong Grocery,9843.27,5,0.49,-1254.98
+493,ORD00493,03-06-2024,09-06-2024,Julie Yoder,Consumer,Chennai,Beauty,Possible Fashion,6592.76,6,0.36,-195.54
+494,ORD00494,06-09-2025,11-09-2025,Sherri Walker,Home Office,Delhi,Beauty,Who Electronics,1502.49,7,0.13,442.85
+495,ORD00495,16-08-2024,21-08-2024,Shari Gray,Corporate,Pune,Fashion,Owner Furniture,7957.45,9,0.18,-130.01
+496,ORD00496,17-12-2025,18-12-2025,Curtis Diaz,Consumer,Pune,Furniture,Brother Fashion,6427.49,2,0.39,1753.64
+497,ORD00497,12-06-2025,15-06-2025,Kimberly Lamb,Home Office,Delhi,Furniture,Glass Electronics,4711.8,10,0.12,17.36
+498,ORD00498,31-12-2024,05-01-2025,Mr. Gary Wright,Consumer,Chennai,Beauty,Station Fashion,266.73,7,0.24,-28.63
+499,ORD00499,26-11-2025,01-12-2025,Natasha Hunter,Corporate,Delhi,Electronics,Growth Grocery,2766.76,2,0.38,686.78
+500,ORD00500,07-04-2026,14-04-2026,Amy Jones,Consumer,Delhi,Furniture,Field Furniture,6773.05,10,0.28,777.33
+501,ORD00501,18-01-2025,24-01-2025,Lisa Miller,Corporate,Delhi,Beauty,Out Electronics,5635.17,6,0.38,-354.96
+502,ORD00502,18-05-2024,25-05-2024,Michael Jackson,Home Office,Mumbai,Electronics,Air Grocery,2600.49,6,0.2,-424.57
+503,ORD00503,27-08-2024,29-08-2024,Deborah Richards,Corporate,Hyderabad,Furniture,Stand Fashion,6029.87,6,0.5,-67.12
+504,ORD00504,15-10-2025,21-10-2025,Jasmine Sullivan,Home Office,Chennai,Fashion,Since Grocery,950.93,4,0.13,211.22
+505,ORD00505,20-09-2024,25-09-2024,Erin Ross,Corporate,Delhi,Grocery,Above Grocery,3962.01,9,0.21,1270.75
+506,ORD00506,11-06-2024,14-06-2024,Elizabeth Reed,Corporate,Bangalore,Grocery,Interview Electronics,1014.62,3,0.38,124.64
+507,ORD00507,11-02-2025,16-02-2025,Derrick Lucas,Home Office,Chennai,Beauty,Green Beauty,2791.24,10,0.28,503.92
+508,ORD00508,24-02-2025,26-02-2025,Cheyenne Vargas MD,Consumer,Bangalore,Beauty,Commercial Fashion,2866.17,7,0.19,-0.63
+509,ORD00509,29-08-2025,01-09-2025,Dwayne Pineda,Corporate,Delhi,Grocery,Whose Grocery,8670.57,2,0.01,164.87
+510,ORD00510,18-04-2025,19-04-2025,John Morgan,Corporate,Mumbai,Fashion,Respond Grocery,7089.73,7,0.49,-21.59
+511,ORD00511,04-03-2026,10-03-2026,Michael Murray,Consumer,Mumbai,Furniture,Success Fashion,6094.23,10,0.13,976.47
+512,ORD00512,20-02-2025,21-02-2025,Adrian Reynolds,Home Office,Chennai,Grocery,Military Electronics,4309.81,4,0.04,332.78
+513,ORD00513,02-11-2024,03-11-2024,Alexandra Watson,Home Office,Chennai,Electronics,Offer Grocery,4264.54,7,0.37,45.65
+514,ORD00514,07-10-2025,10-10-2025,Maria Anderson,Home Office,Mumbai,Furniture,World Beauty,7818.69,5,0.28,357.84
+515,ORD00515,29-11-2025,30-11-2025,David Greene,Home Office,Chennai,Furniture,Fire Grocery,5933.92,10,0,-616.57
+516,ORD00516,26-04-2026,29-04-2026,Michael Hughes,Consumer,Chennai,Grocery,Final Furniture,2531.09,5,0.02,806.61
+517,ORD00517,02-08-2024,04-08-2024,Robert Rhodes,Corporate,Chennai,Beauty,Medical Beauty,4368.63,4,0.08,1252.93
+518,ORD00518,05-12-2024,09-12-2024,Ryan Berry,Consumer,Delhi,Electronics,Treat Grocery,7875.52,7,0,2358.7
+519,ORD00519,20-03-2025,27-03-2025,Connie Miller,Consumer,Hyderabad,Electronics,Fly Beauty,728.41,4,0.04,112.95
+520,ORD00520,18-01-2025,24-01-2025,Jeffrey Wagner,Consumer,Chennai,Furniture,Positive Beauty,6404.75,2,0.4,596.1
+521,ORD00521,12-02-2026,14-02-2026,Angel Hernandez,Home Office,Hyderabad,Beauty,Each Electronics,4658.14,8,0.26,112.41
+522,ORD00522,02-09-2025,08-09-2025,Claire Smith,Corporate,Pune,Electronics,Sea Grocery,1132.68,3,0.13,-4.03
+523,ORD00523,16-04-2025,18-04-2025,Mariah Robinson,Home Office,Pune,Electronics,Hard Beauty,338.96,2,0.17,49.68
+524,ORD00524,11-12-2025,13-12-2025,Mr. Timothy Stewart DVM,Consumer,Chennai,Beauty,Lead Beauty,293.54,6,0.36,102.11
+525,ORD00525,28-05-2024,30-05-2024,Amy Young,Consumer,Delhi,Electronics,Room Beauty,1634.69,10,0.48,347.26
+526,ORD00526,02-07-2025,03-07-2025,Jacob Myers,Consumer,Mumbai,Furniture,All Electronics,6733.4,8,0.42,766.03
+527,ORD00527,24-05-2024,26-05-2024,Madison Mendoza,Home Office,Delhi,Furniture,Nation Fashion,1930.47,1,0.27,-187.07
+528,ORD00528,10-06-2025,12-06-2025,Jamie Long,Consumer,Bangalore,Furniture,Return Electronics,7087.32,7,0.42,327.64
+529,ORD00529,11-03-2026,14-03-2026,Michael Miller,Corporate,Bangalore,Grocery,Military Fashion,4630.2,3,0.45,186.07
+530,ORD00530,10-11-2024,13-11-2024,Savannah Vance,Home Office,Hyderabad,Beauty,Experience Grocery,8738.73,7,0.31,1411.06
+531,ORD00531,27-12-2024,29-12-2024,Melissa Bowman,Corporate,Chennai,Electronics,Learn Furniture,1136.3,2,0.33,-118.51
+532,ORD00532,10-12-2025,17-12-2025,Brittany Watkins,Corporate,Pune,Furniture,To Electronics,8388.45,6,0.29,89.44
+533,ORD00533,22-12-2025,24-12-2025,Sara Tucker,Corporate,Delhi,Grocery,Him Beauty,9582.99,6,0.27,828.1
+534,ORD00534,04-05-2026,06-05-2026,Daniel Obrien,Consumer,Pune,Fashion,Structure Grocery,7372.8,7,0.43,-164.74
+535,ORD00535,09-10-2025,12-10-2025,Jesus Holmes,Corporate,Mumbai,Electronics,Stock Furniture,7486.33,8,0.02,-560.63
+536,ORD00536,06-03-2026,07-03-2026,Claire Le,Corporate,Pune,Beauty,Minute Grocery,2941.53,9,0.04,-537.72
+537,ORD00537,12-07-2025,17-07-2025,Angela Medina,Corporate,Bangalore,Beauty,Gas Furniture,7964.06,7,0.02,325.8
+538,ORD00538,08-10-2024,11-10-2024,John Daniels,Consumer,Pune,Fashion,Radio Beauty,7896.93,5,0.09,20.92
+539,ORD00539,23-12-2025,28-12-2025,Mark Thomas,Consumer,Mumbai,Furniture,During Grocery,803.42,4,0.13,252.97
+540,ORD00540,28-11-2025,01-12-2025,Kevin Lewis,Home Office,Hyderabad,Electronics,Western Fashion,9516.4,9,0.11,-845.35
+541,ORD00541,03-03-2025,05-03-2025,Kevin Stewart,Home Office,Hyderabad,Grocery,Commercial Grocery,3262.08,2,0.42,-348.86
+542,ORD00542,14-12-2024,16-12-2024,Jenny Stone,Home Office,Pune,Beauty,Pick Grocery,9542.42,1,0.16,104.07
+543,ORD00543,03-12-2025,05-12-2025,Juan Bryant,Consumer,Hyderabad,Furniture,Establish Fashion,8744.5,10,0.29,2111.63
+544,ORD00544,14-11-2024,15-11-2024,Dr. Michael Daniels MD,Consumer,Hyderabad,Fashion,Where Electronics,6437.88,7,0.43,-209.94
+545,ORD00545,04-06-2025,09-06-2025,Jo Woodard,Corporate,Mumbai,Furniture,Pick Electronics,5892.3,5,0.02,908.92
+546,ORD00546,14-01-2026,16-01-2026,Diane Davis,Corporate,Pune,Beauty,For Grocery,4645.2,6,0.35,190.09
+547,ORD00547,27-05-2025,30-05-2025,Aaron Wright,Consumer,Mumbai,Fashion,Office Furniture,9783.98,5,0.45,-371.17
+548,ORD00548,20-12-2024,25-12-2024,Lydia Foster,Corporate,Delhi,Beauty,Wish Furniture,6699.34,7,0.01,-921.8
+549,ORD00549,12-09-2024,18-09-2024,Emily Stanley,Corporate,Hyderabad,Beauty,Recent Grocery,5052.88,7,0.2,197.29
+550,ORD00550,10-11-2025,11-11-2025,Michelle Martin,Consumer,Hyderabad,Fashion,Subject Grocery,2561.57,3,0.48,115.82
+551,ORD00551,02-01-2025,08-01-2025,Gabrielle Gregory,Home Office,Hyderabad,Fashion,Large Furniture,4887.31,5,0.08,-651.96
+552,ORD00552,22-07-2024,26-07-2024,Wanda Harper DDS,Consumer,Pune,Grocery,Avoid Grocery,3829.02,8,0.12,-321.92
+553,ORD00553,21-12-2024,23-12-2024,Emily Snyder,Consumer,Bangalore,Grocery,Cup Fashion,3476.28,1,0.23,517.14
+554,ORD00554,30-11-2025,04-12-2025,Joshua Sanchez,Corporate,Chennai,Beauty,System Grocery,2222.42,3,0.24,129.36
+555,ORD00555,17-07-2025,24-07-2025,William Glenn,Corporate,Delhi,Grocery,Memory Electronics,3532.47,2,0.39,-296.45
+556,ORD00556,07-12-2024,11-12-2024,Melissa Andrews,Home Office,Delhi,Electronics,Family Electronics,4849.74,8,0.09,122.49
+557,ORD00557,29-03-2025,31-03-2025,Nichole Lopez,Home Office,Mumbai,Fashion,Maybe Grocery,7758.63,1,0.19,163.14
+558,ORD00558,23-12-2024,27-12-2024,Richard Finley DVM,Corporate,Bangalore,Electronics,Or Fashion,3755.86,7,0.05,246.67
+559,ORD00559,06-10-2024,08-10-2024,Mariah Ramos,Home Office,Bangalore,Furniture,Those Electronics,4134.85,8,0.03,471.39
+560,ORD00560,09-04-2025,12-04-2025,Ricky Smith,Consumer,Delhi,Grocery,Customer Beauty,9248.81,5,0.4,903.21
+561,ORD00561,22-04-2025,28-04-2025,Jason Black,Consumer,Mumbai,Furniture,Loss Grocery,1618.34,5,0.39,274.07
+562,ORD00562,17-09-2024,24-09-2024,Taylor Schneider,Consumer,Chennai,Furniture,During Furniture,9775.33,7,0.2,939.64
+563,ORD00563,06-05-2025,11-05-2025,Steven Villa,Home Office,Bangalore,Beauty,Happen Beauty,7546.73,1,0.05,1566.04
+564,ORD00564,14-10-2025,15-10-2025,Maria Fletcher,Corporate,Delhi,Fashion,Position Beauty,8135.37,1,0.16,1762.2
+565,ORD00565,08-05-2024,11-05-2024,Christopher Leon,Consumer,Chennai,Fashion,More Furniture,8988.05,6,0.23,-1324.6
+566,ORD00566,26-06-2024,27-06-2024,Joshua Hernandez,Home Office,Delhi,Fashion,A Beauty,2781.56,5,0.11,766.17
+567,ORD00567,11-07-2024,14-07-2024,David Wolfe,Consumer,Pune,Furniture,Build Furniture,4518.98,1,0.18,496.64
+568,ORD00568,27-12-2024,03-01-2025,Stacy Gentry,Corporate,Pune,Fashion,Bill Furniture,7254.59,2,0.11,1137.44
+569,ORD00569,27-09-2025,30-09-2025,Rebecca Myers,Home Office,Mumbai,Furniture,Themselves Grocery,8812.37,7,0.3,-537.98
+570,ORD00570,06-02-2025,08-02-2025,Kevin Howard,Consumer,Pune,Electronics,Force Grocery,1749.17,9,0.07,396.36
+571,ORD00571,06-10-2025,08-10-2025,Jeffrey Stevens,Consumer,Bangalore,Furniture,Enough Fashion,166.55,6,0.49,24.18
+572,ORD00572,21-03-2025,23-03-2025,Christopher Jones,Consumer,Hyderabad,Electronics,Manager Electronics,1176.23,7,0.28,188.08
+573,ORD00573,23-10-2025,29-10-2025,Ashley Meyer,Consumer,Hyderabad,Grocery,Task Fashion,6188.89,3,0.09,361.86
+574,ORD00574,02-07-2025,09-07-2025,Jennifer Ward,Consumer,Mumbai,Electronics,Time Beauty,783.72,2,0.16,168.41
+575,ORD00575,03-07-2024,07-07-2024,Maria Griffith,Home Office,Mumbai,Fashion,Arrive Beauty,7234.69,3,0.06,1341.79
+576,ORD00576,01-02-2026,08-02-2026,Jacqueline Burton,Home Office,Hyderabad,Grocery,Attorney Grocery,1662.48,1,0.43,-94.23
+577,ORD00577,09-02-2025,12-02-2025,Thomas Howard,Home Office,Mumbai,Fashion,Many Fashion,4989.88,6,0.14,-635.13
+578,ORD00578,14-04-2026,17-04-2026,Ashley Jones,Corporate,Delhi,Electronics,Simply Grocery,1614.36,9,0.11,-218.15
+579,ORD00579,04-02-2025,10-02-2025,Raymond Fitzpatrick,Consumer,Chennai,Beauty,Itself Beauty,5917.68,4,0.31,-937.52
+580,ORD00580,26-10-2024,27-10-2024,Donald Evans,Consumer,Chennai,Fashion,Close Beauty,7182.63,6,0.14,338.63
+581,ORD00581,24-12-2024,30-12-2024,Eric Hill,Corporate,Mumbai,Grocery,Cause Fashion,5961.72,6,0.21,200.32
+582,ORD00582,22-12-2024,27-12-2024,Debbie King,Home Office,Bangalore,Furniture,Get Furniture,4689.32,1,0.09,73.12
+583,ORD00583,02-10-2025,07-10-2025,Danielle Hancock,Corporate,Bangalore,Furniture,Heart Furniture,6313.73,6,0.28,-98.46
+584,ORD00584,02-05-2026,08-05-2026,Karen Mendoza,Consumer,Delhi,Electronics,Senior Fashion,3573.48,6,0.41,-446.16
+585,ORD00585,31-12-2024,01-01-2025,Matthew Bell,Consumer,Pune,Electronics,Federal Grocery,8613,7,0.22,655.85
+586,ORD00586,06-12-2025,07-12-2025,Jason Hayes,Consumer,Hyderabad,Furniture,Everyone Grocery,1042.86,2,0.23,94.44
+587,ORD00587,17-04-2025,20-04-2025,Lisa Carpenter,Consumer,Bangalore,Beauty,Message Electronics,3336.72,1,0.24,755.1
+588,ORD00588,08-04-2026,13-04-2026,Jill Barr,Corporate,Pune,Grocery,Put Fashion,4666.9,4,0.37,272.71
+589,ORD00589,08-01-2026,10-01-2026,Diane Ponce,Consumer,Pune,Fashion,Take Electronics,576.45,1,0.44,-96.8
+590,ORD00590,12-12-2025,19-12-2025,Alexis Anderson,Consumer,Hyderabad,Electronics,Marriage Grocery,9786.92,4,0.29,-186.52
+591,ORD00591,01-01-2026,05-01-2026,Raymond Wallace,Consumer,Bangalore,Fashion,Year Furniture,7429.62,10,0.06,891.98
+592,ORD00592,29-11-2024,05-12-2024,Matthew Tran,Corporate,Bangalore,Beauty,Together Electronics,189.45,8,0.39,-28.58
+593,ORD00593,10-11-2024,16-11-2024,William Roberts,Corporate,Pune,Furniture,Agency Furniture,5127.89,3,0.28,1787.29
+594,ORD00594,16-10-2024,23-10-2024,Jacqueline Graves,Corporate,Chennai,Beauty,Character Beauty,9475.49,4,0.49,-928.98
+595,ORD00595,28-06-2025,02-07-2025,Robert Booker,Home Office,Chennai,Beauty,Range Grocery,3926.4,5,0.16,641.89
+596,ORD00596,06-11-2024,10-11-2024,Wesley Hunt,Corporate,Bangalore,Furniture,Practice Electronics,4379.47,5,0.22,1379.63
+597,ORD00597,29-10-2025,02-11-2025,Tanya Lewis,Home Office,Delhi,Grocery,Probably Electronics,3086,3,0.02,281.6
+598,ORD00598,03-04-2026,09-04-2026,Dawn Hughes,Consumer,Delhi,Furniture,Parent Grocery,1071.58,4,0.18,-84.08
+599,ORD00599,25-02-2026,01-03-2026,Melissa Gonzalez,Corporate,Mumbai,Grocery,Image Electronics,4722.59,6,0.41,-398.21
+600,ORD00600,31-07-2024,07-08-2024,Jennifer Fox,Corporate,Hyderabad,Furniture,Care Grocery,3785.93,4,0.27,589.99
+601,ORD00601,24-07-2024,25-07-2024,Ariel Aguilar,Corporate,Chennai,Beauty,Share Electronics,9828.78,5,0.01,3033.74
+602,ORD00602,09-11-2024,12-11-2024,Michael Johnson,Home Office,Bangalore,Beauty,Dark Electronics,4452.02,7,0.03,-522.21
+603,ORD00603,25-05-2025,31-05-2025,Heather Robertson,Consumer,Delhi,Grocery,Rich Furniture,9535.75,10,0.25,2418.89
+604,ORD00604,27-06-2024,03-07-2024,Joseph Chaney,Consumer,Bangalore,Grocery,She Fashion,5823.65,5,0.38,123.95
+605,ORD00605,13-09-2024,16-09-2024,Jacqueline Johnson,Consumer,Delhi,Fashion,Note Beauty,1707.31,6,0,-190.48
+606,ORD00606,16-09-2025,18-09-2025,Monique Romero,Consumer,Bangalore,Fashion,Process Beauty,9480.69,8,0.31,2169.74
+607,ORD00607,03-03-2025,09-03-2025,James Garrison,Consumer,Delhi,Electronics,Spring Grocery,8946.86,7,0.11,592.62
+608,ORD00608,25-01-2026,31-01-2026,Colin Pierce,Corporate,Hyderabad,Grocery,Stop Furniture,3531.05,3,0.35,-199.36
+609,ORD00609,07-02-2026,12-02-2026,Elizabeth Garcia,Corporate,Mumbai,Furniture,Strategy Electronics,7392.73,8,0.46,-1072.03
+610,ORD00610,19-07-2025,20-07-2025,Brandi Gonzalez DVM,Corporate,Chennai,Grocery,Anyone Electronics,3399.27,6,0.08,223.15
+611,ORD00611,18-05-2024,19-05-2024,James Brooks,Consumer,Hyderabad,Electronics,How Beauty,9623.97,5,0.22,2734.67
+612,ORD00612,21-01-2026,27-01-2026,Melissa Murray,Consumer,Delhi,Furniture,White Furniture,5576.88,4,0.4,-143.18
+613,ORD00613,09-12-2024,10-12-2024,Dylan Harris,Home Office,Chennai,Grocery,Remember Beauty,5315.67,6,0.24,812.77
+614,ORD00614,15-09-2024,21-09-2024,Don Brown,Home Office,Mumbai,Grocery,Food Fashion,552.08,6,0.25,11.93
+615,ORD00615,28-03-2025,04-04-2025,Lisa Lewis,Corporate,Pune,Fashion,While Fashion,7968.46,8,0.23,227.89
+616,ORD00616,30-12-2024,01-01-2025,Theresa Morgan,Home Office,Hyderabad,Electronics,Lay Beauty,1756.47,1,0.18,50.84
+617,ORD00617,03-02-2026,09-02-2026,Caitlin Richard,Home Office,Bangalore,Furniture,School Fashion,4372.09,10,0.31,1411.95
+618,ORD00618,19-06-2025,25-06-2025,Monica Curtis,Home Office,Hyderabad,Beauty,I Grocery,2627.82,1,0.36,-299.82
+619,ORD00619,01-09-2024,05-09-2024,Gina Reeves,Consumer,Chennai,Electronics,Expert Furniture,2123.92,7,0.36,143.64
+620,ORD00620,26-05-2025,29-05-2025,Elizabeth Parker,Home Office,Delhi,Furniture,Per Furniture,2127.88,4,0.27,-49.3
+621,ORD00621,23-02-2026,27-02-2026,Natalie Lee,Consumer,Bangalore,Fashion,Now Beauty,665.25,7,0.14,-65.05
+622,ORD00622,01-01-2026,03-01-2026,Elizabeth Kennedy,Home Office,Delhi,Electronics,Lose Grocery,6078.52,6,0.04,341.43
+623,ORD00623,06-05-2025,12-05-2025,Brian Gray,Consumer,Delhi,Grocery,Whatever Grocery,9860.49,6,0.05,-318.52
+624,ORD00624,04-04-2026,05-04-2026,Laura Tapia,Corporate,Chennai,Electronics,Light Fashion,870.36,2,0.07,36.83
+625,ORD00625,02-07-2025,09-07-2025,Lee Watts,Corporate,Hyderabad,Beauty,Sing Fashion,187.99,3,0.2,-7.41
+626,ORD00626,26-05-2024,28-05-2024,Mike Lewis,Corporate,Mumbai,Electronics,Even Fashion,3904.72,5,0,-617.07
+627,ORD00627,12-04-2025,19-04-2025,Sonya Berg,Corporate,Hyderabad,Fashion,Standard Fashion,6319.24,6,0.09,-1074.97
+628,ORD00628,26-06-2025,01-07-2025,Mike Chase,Home Office,Delhi,Fashion,Feel Fashion,3854.39,7,0.23,-57.43
+629,ORD00629,25-02-2026,02-03-2026,Jonathan Hunter,Corporate,Bangalore,Grocery,The Beauty,129.15,1,0.1,-2.17
+630,ORD00630,13-10-2024,16-10-2024,Tim Martinez,Consumer,Delhi,Electronics,Different Electronics,2016.11,8,0.35,524.1
+631,ORD00631,29-10-2024,04-11-2024,Adam Clay,Home Office,Mumbai,Beauty,Decade Furniture,6608.51,10,0.29,-136.37
+632,ORD00632,23-10-2024,27-10-2024,Keith Coffey,Home Office,Bangalore,Beauty,Good Grocery,2548.12,7,0.09,-330.69
+633,ORD00633,19-01-2025,25-01-2025,Julie Cruz,Corporate,Mumbai,Beauty,Crime Electronics,2585.24,8,0.26,52.76
+634,ORD00634,24-08-2024,29-08-2024,Robert Roberts,Corporate,Mumbai,Grocery,Film Fashion,6981.3,9,0.16,1955.75
+635,ORD00635,17-02-2025,20-02-2025,Michael Peterson,Consumer,Chennai,Furniture,Meet Grocery,6592.39,3,0.07,974.59
+636,ORD00636,14-12-2025,18-12-2025,Seth Mills,Corporate,Hyderabad,Beauty,My Grocery,8547.59,8,0.16,261.19
+637,ORD00637,31-07-2024,03-08-2024,Kevin Jenkins,Corporate,Mumbai,Electronics,Serious Fashion,7621.25,7,0.45,-1429.51
+638,ORD00638,04-10-2025,07-10-2025,John Bradley,Consumer,Pune,Furniture,Industry Furniture,1063.05,9,0.34,184.26
+639,ORD00639,03-05-2026,04-05-2026,Amanda Johnson,Home Office,Chennai,Beauty,Today Fashion,1612.48,10,0.24,-298.57
+640,ORD00640,18-07-2025,24-07-2025,Carolyn Silva,Consumer,Pune,Fashion,Up Grocery,4163.65,9,0.02,-325.09
+641,ORD00641,04-05-2026,11-05-2026,Stacey Bishop,Home Office,Chennai,Beauty,Movie Furniture,8526.5,1,0.49,812.57
+642,ORD00642,31-08-2024,03-09-2024,Emily Obrien,Consumer,Chennai,Grocery,Could Beauty,4424.52,7,0.05,1182.15
+643,ORD00643,23-12-2024,24-12-2024,Eric Clark,Consumer,Delhi,Fashion,Stuff Beauty,2995.94,10,0.04,-160.06
+644,ORD00644,10-11-2024,11-11-2024,Ricardo Patterson,Consumer,Chennai,Furniture,Career Grocery,4023.34,8,0.25,22.22
+645,ORD00645,16-07-2024,22-07-2024,Kathleen Barron,Home Office,Delhi,Beauty,Tree Fashion,3836.9,9,0.13,1313.78
+646,ORD00646,15-06-2025,19-06-2025,Deborah Fuller,Home Office,Hyderabad,Electronics,Both Beauty,2417.94,5,0.07,118.08
+647,ORD00647,03-03-2025,09-03-2025,Madison Hayes,Corporate,Pune,Grocery,Forget Beauty,2121.03,9,0.08,97.51
+648,ORD00648,25-02-2025,04-03-2025,Karen Dougherty,Consumer,Chennai,Grocery,Half Fashion,4757.44,1,0.43,56.46
+649,ORD00649,13-09-2025,17-09-2025,Kenneth Holland,Home Office,Pune,Grocery,Official Grocery,7990.85,6,0.13,2673.53
+650,ORD00650,03-03-2025,05-03-2025,William Thompson,Corporate,Delhi,Electronics,Herself Furniture,2274.57,8,0.05,668.06
+651,ORD00651,08-08-2024,15-08-2024,Richard Johnson,Home Office,Chennai,Fashion,People Furniture,7623.72,10,0.44,2155.58
+652,ORD00652,13-02-2025,18-02-2025,Kevin Parker,Home Office,Hyderabad,Electronics,Training Furniture,1584.4,6,0.27,105.06
+653,ORD00653,08-04-2025,10-04-2025,Mrs. Alexis James,Home Office,Bangalore,Furniture,Teacher Beauty,5959.85,10,0.16,-872.32
+654,ORD00654,06-11-2024,10-11-2024,Christian Flores,Consumer,Pune,Beauty,Music Electronics,268.09,8,0.14,56.18
+655,ORD00655,22-06-2024,24-06-2024,John Vazquez,Corporate,Bangalore,Beauty,Eat Beauty,919.02,4,0.49,126.72
+656,ORD00656,20-05-2024,21-05-2024,Katrina Alvarez,Home Office,Delhi,Electronics,Value Electronics,9408.3,7,0.27,1732.34
+657,ORD00657,27-01-2025,28-01-2025,Kevin Carter,Home Office,Mumbai,Fashion,Spring Furniture,6211.18,2,0.44,134.92
+658,ORD00658,09-04-2025,11-04-2025,Shannon Delgado,Consumer,Chennai,Electronics,Believe Beauty,934.17,4,0.41,-82.43
+659,ORD00659,06-01-2025,13-01-2025,Randall Smith,Corporate,Bangalore,Electronics,Answer Furniture,3711.31,9,0.02,367.21
+660,ORD00660,02-11-2024,03-11-2024,Rodney Mann,Consumer,Hyderabad,Beauty,Create Electronics,6091.52,1,0.02,-724.92
+661,ORD00661,10-09-2025,13-09-2025,Mrs. Susan Hayes,Corporate,Chennai,Electronics,Note Fashion,542.06,10,0.07,142.99
+662,ORD00662,24-01-2026,27-01-2026,Kathryn Campbell,Consumer,Bangalore,Electronics,Guy Grocery,3639.11,3,0.33,-174.34
+663,ORD00663,25-06-2024,26-06-2024,Dennis Torres,Consumer,Bangalore,Electronics,Down Furniture,1547.5,5,0.41,379.31
+664,ORD00664,04-10-2025,06-10-2025,Paul Norris,Corporate,Bangalore,Beauty,Anyone Furniture,9455.83,2,0.34,1779.48
+665,ORD00665,25-06-2024,28-06-2024,Lisa Mann,Consumer,Delhi,Grocery,Pattern Furniture,7217.96,5,0.14,1659.4
+666,ORD00666,14-02-2026,15-02-2026,Zoe Rich,Corporate,Hyderabad,Grocery,Thank Fashion,8356.27,5,0.46,-474.17
+667,ORD00667,29-11-2025,04-12-2025,Adam Knox,Corporate,Mumbai,Beauty,Maintain Fashion,987.2,1,0.36,181.89
+668,ORD00668,24-04-2025,27-04-2025,Nicholas Sellers,Corporate,Delhi,Grocery,Near Grocery,1075.72,1,0.31,202.89
+669,ORD00669,15-02-2026,20-02-2026,James Gonzalez,Home Office,Mumbai,Furniture,Security Grocery,1673.71,2,0.25,-265.74
+670,ORD00670,22-10-2025,29-10-2025,Thomas Rivera,Corporate,Delhi,Fashion,Morning Electronics,5885.07,9,0.3,-910.63
+671,ORD00671,27-01-2026,02-02-2026,Javier Bruce,Home Office,Mumbai,Grocery,Manage Beauty,7267.21,6,0.38,-1254.53
+672,ORD00672,20-11-2024,26-11-2024,Bruce Cook,Consumer,Delhi,Grocery,Long Electronics,7494.54,7,0.25,1346.03
+673,ORD00673,12-09-2024,18-09-2024,Jasmin Osborn PhD,Home Office,Hyderabad,Furniture,North Fashion,8471.94,7,0.4,508.72
+674,ORD00674,30-04-2026,06-05-2026,Sheri Henry,Home Office,Pune,Furniture,Career Grocery,4526.31,3,0.28,-443.87
+675,ORD00675,16-06-2024,19-06-2024,Henry Smith,Consumer,Hyderabad,Grocery,Brother Furniture,4337.65,9,0.48,265.38
+676,ORD00676,06-06-2025,12-06-2025,Stephanie Vega,Home Office,Hyderabad,Electronics,Strong Electronics,8117.56,9,0.43,-1414.58
+677,ORD00677,14-10-2024,16-10-2024,Jason Jones,Corporate,Chennai,Electronics,Station Furniture,5126.31,10,0.17,1629.26
+678,ORD00678,04-12-2024,05-12-2024,Wyatt King,Consumer,Chennai,Beauty,Fall Grocery,6998.96,1,0,348.22
+679,ORD00679,03-11-2025,04-11-2025,Michael David,Consumer,Chennai,Electronics,Really Beauty,5888.67,6,0.45,1675.82
+680,ORD00680,10-10-2025,13-10-2025,Taylor Phelps,Corporate,Delhi,Fashion,Thought Beauty,4237.87,9,0.16,757.25
+681,ORD00681,07-09-2024,09-09-2024,Alexander White,Home Office,Chennai,Electronics,Later Furniture,2683.07,6,0.26,49.31
+682,ORD00682,21-05-2024,28-05-2024,Margaret Ellison,Consumer,Chennai,Grocery,Establish Electronics,7056.61,4,0.13,959.78
+683,ORD00683,10-05-2025,15-05-2025,Brooke Wright,Consumer,Pune,Beauty,Father Furniture,1696.87,2,0.09,-220.82
+684,ORD00684,10-10-2024,13-10-2024,James Graham,Consumer,Chennai,Grocery,Security Fashion,5887.83,7,0.48,1841.18
+685,ORD00685,05-04-2026,08-04-2026,Kyle Moreno,Consumer,Mumbai,Grocery,Class Fashion,1939.04,3,0.49,547.76
+686,ORD00686,20-10-2024,23-10-2024,Christine Gonzales,Consumer,Hyderabad,Grocery,Mother Fashion,4606,1,0.11,58.53
+687,ORD00687,24-12-2024,29-12-2024,Danielle Bush,Consumer,Chennai,Grocery,Policy Fashion,8644.51,8,0.4,2329.42
+688,ORD00688,01-01-2026,05-01-2026,Maria Thompson,Home Office,Chennai,Fashion,Knowledge Electronics,5086.4,6,0.01,-12.78
+689,ORD00689,08-12-2024,09-12-2024,Mario Wallace,Consumer,Pune,Beauty,Shake Beauty,2743.17,9,0.34,-119.73
+690,ORD00690,17-01-2025,21-01-2025,Stephanie Patrick,Consumer,Chennai,Electronics,Kitchen Grocery,5324.82,2,0.3,1592.07
+691,ORD00691,28-05-2024,01-06-2024,Matthew Henderson,Corporate,Hyderabad,Furniture,Career Fashion,3011.05,4,0.46,15.41
+692,ORD00692,01-02-2026,06-02-2026,Kimberly Cook,Home Office,Hyderabad,Beauty,Officer Furniture,7199.16,6,0.34,511.23
+693,ORD00693,01-04-2026,05-04-2026,Joseph Davidson,Corporate,Delhi,Beauty,Beyond Grocery,2672.16,4,0.37,607.15
+694,ORD00694,30-03-2026,01-04-2026,Bobby Romero,Consumer,Mumbai,Electronics,Make Furniture,6274.3,2,0.33,2098.88
+695,ORD00695,04-04-2025,09-04-2025,Nicole Tyler,Consumer,Chennai,Fashion,Tough Grocery,3388.23,2,0.32,777.71
+696,ORD00696,09-09-2024,10-09-2024,Adam Young,Home Office,Hyderabad,Grocery,Sort Fashion,5748.48,4,0.26,-630.48
+697,ORD00697,09-06-2024,15-06-2024,Jeffrey Alvarez,Corporate,Hyderabad,Fashion,Development Beauty,8115.51,5,0.13,1355.46
+698,ORD00698,23-03-2025,29-03-2025,Kelly Fleming MD,Home Office,Delhi,Beauty,Sound Fashion,9309.59,10,0.07,-519.78
+699,ORD00699,06-05-2025,10-05-2025,Katherine Benitez,Consumer,Delhi,Beauty,Be Fashion,4462.37,10,0.33,1221.39
+700,ORD00700,24-11-2024,01-12-2024,Tara Glenn,Corporate,Mumbai,Grocery,Draw Furniture,5125.47,3,0.23,202.83
+701,ORD00701,03-09-2024,10-09-2024,Susan Rivera,Corporate,Pune,Grocery,Yeah Beauty,3390.15,8,0.13,-189.37
+702,ORD00702,04-07-2025,06-07-2025,Bridget Gomez,Consumer,Bangalore,Beauty,Ability Beauty,528.78,7,0.04,-75.16
+703,ORD00703,13-04-2025,19-04-2025,Charlene Jimenez,Home Office,Mumbai,Furniture,Book Furniture,4184.99,9,0.04,638.7
+704,ORD00704,02-12-2024,07-12-2024,Kendra Le,Corporate,Bangalore,Electronics,Former Furniture,4218.53,3,0.28,1013.97
+705,ORD00705,11-01-2025,13-01-2025,Kevin Buck,Home Office,Delhi,Electronics,Maybe Furniture,2163.49,1,0.1,-293.74
+706,ORD00706,23-01-2026,25-01-2026,Ryan Snyder DDS,Consumer,Delhi,Grocery,Somebody Beauty,1906.88,2,0.28,525.8
+707,ORD00707,23-12-2025,29-12-2025,Michelle Reyes,Consumer,Mumbai,Grocery,Now Beauty,4387.56,10,0.44,381.36
+708,ORD00708,08-02-2025,14-02-2025,Courtney Gonzalez,Home Office,Delhi,Beauty,Manage Grocery,7807.33,8,0.17,-153.39
+709,ORD00709,29-09-2024,04-10-2024,Allison Davis,Consumer,Mumbai,Grocery,Think Electronics,1608,3,0.36,382.38
+710,ORD00710,15-12-2025,20-12-2025,Shannon Hernandez,Corporate,Pune,Electronics,Republican Fashion,4163.78,10,0.27,250.78
+711,ORD00711,18-09-2025,24-09-2025,Spencer Reynolds,Home Office,Bangalore,Furniture,Boy Furniture,4477.34,9,0.3,-406.77
+712,ORD00712,09-10-2025,12-10-2025,Francisco Brown Jr.,Consumer,Delhi,Beauty,Mention Furniture,1819.22,4,0.11,182.91
+713,ORD00713,10-01-2026,13-01-2026,Anthony Mccormick,Corporate,Mumbai,Grocery,Tonight Grocery,5508.56,10,0.15,671.96
+714,ORD00714,15-05-2024,21-05-2024,Steven Williams,Home Office,Pune,Furniture,Want Furniture,1819.93,1,0.04,225.72
+715,ORD00715,23-09-2024,28-09-2024,Patrick Riley,Consumer,Mumbai,Beauty,Position Grocery,7177.44,1,0.18,-1139.84
+716,ORD00716,26-03-2026,31-03-2026,Claire Khan,Consumer,Hyderabad,Furniture,Which Beauty,9799.18,8,0.24,24.14
+717,ORD00717,21-07-2025,27-07-2025,Peter Hughes,Consumer,Mumbai,Furniture,Term Furniture,9838.34,5,0.47,692.51
+718,ORD00718,16-11-2025,21-11-2025,Mrs. Margaret Kelley PhD,Home Office,Chennai,Beauty,Miss Beauty,4337.53,10,0.17,-401.07
+719,ORD00719,10-08-2025,12-08-2025,Mike Reed,Corporate,Chennai,Electronics,Cut Fashion,9397.66,10,0.24,1158.67
+720,ORD00720,25-02-2025,01-03-2025,David Cole,Home Office,Delhi,Beauty,View Furniture,6743.66,4,0.13,1261.21
+721,ORD00721,08-08-2025,12-08-2025,Eric Stafford,Corporate,Delhi,Fashion,Though Grocery,9619.37,2,0.29,2822.13
+722,ORD00722,16-11-2025,23-11-2025,Beth Larsen,Consumer,Mumbai,Grocery,Behind Grocery,4003.29,2,0.39,247.89
+723,ORD00723,01-12-2025,04-12-2025,Donald Lowe,Corporate,Chennai,Grocery,Guy Fashion,1442.48,5,0.39,8.09
+724,ORD00724,15-09-2025,18-09-2025,David Hernandez,Corporate,Delhi,Electronics,Establish Grocery,5850.8,9,0.46,-666.32
+725,ORD00725,08-12-2024,12-12-2024,Robin Price,Corporate,Bangalore,Grocery,Artist Electronics,1586.18,10,0.46,-9.67
+726,ORD00726,24-08-2025,29-08-2025,Alicia Brown,Home Office,Pune,Fashion,Western Beauty,9453.01,7,0.42,1711.89
+727,ORD00727,05-11-2024,12-11-2024,James Gray Jr.,Home Office,Delhi,Grocery,Thank Furniture,5914.34,9,0.07,-376
+728,ORD00728,29-01-2026,01-02-2026,Andrea Newman,Consumer,Pune,Beauty,Nor Grocery,6654.05,1,0.4,1182.16
+729,ORD00729,03-03-2025,06-03-2025,Ariana Gonzalez,Consumer,Hyderabad,Fashion,Way Beauty,5247.18,9,0.27,1207.01
+730,ORD00730,25-06-2025,29-06-2025,James Serrano,Home Office,Pune,Furniture,Involve Electronics,6586.06,2,0.12,1006.88
+731,ORD00731,02-07-2024,06-07-2024,Barbara Thompson,Consumer,Pune,Grocery,Late Furniture,3036.63,7,0.04,-46.94
+732,ORD00732,27-05-2024,28-05-2024,Lawrence Kelly,Home Office,Mumbai,Electronics,Two Beauty,8223.44,4,0.02,2237.59
+733,ORD00733,30-04-2025,01-05-2025,Mrs. Monica Gomez,Home Office,Bangalore,Grocery,Senior Beauty,4868.14,4,0.37,964.73
+734,ORD00734,15-07-2025,20-07-2025,Mark Russo,Consumer,Bangalore,Fashion,Describe Furniture,3307.05,1,0.2,-333.08
+735,ORD00735,21-08-2024,22-08-2024,Benjamin Riley,Consumer,Bangalore,Beauty,Will Grocery,3352.49,2,0.04,647.58
+736,ORD00736,08-08-2025,11-08-2025,Corey Davidson,Home Office,Mumbai,Furniture,Table Fashion,8543.24,3,0.5,-156.13
+737,ORD00737,19-07-2024,20-07-2024,Victoria Meyer,Corporate,Pune,Beauty,Goal Furniture,8658.09,3,0.33,1586.24
+738,ORD00738,19-01-2026,21-01-2026,Francisco Reynolds,Home Office,Chennai,Electronics,Or Electronics,1866.29,9,0.35,535.47
+739,ORD00739,07-12-2025,12-12-2025,Megan Payne,Consumer,Delhi,Furniture,Sort Electronics,644.89,2,0.48,-73.61
+740,ORD00740,25-05-2025,26-05-2025,David Costa,Corporate,Chennai,Electronics,Policy Grocery,841.62,9,0.39,66.49
+741,ORD00741,07-02-2026,11-02-2026,Derrick Sullivan,Corporate,Bangalore,Fashion,Congress Grocery,962.35,9,0.29,69.64
+742,ORD00742,23-07-2025,25-07-2025,Melanie Graves,Home Office,Mumbai,Electronics,Question Grocery,4750.02,8,0.1,574.71
+743,ORD00743,10-03-2025,13-03-2025,Joshua Reilly,Home Office,Delhi,Beauty,Perhaps Beauty,5752.29,9,0.03,1604.53
+744,ORD00744,15-11-2024,22-11-2024,Samuel Schultz,Consumer,Pune,Furniture,Lay Furniture,8482.4,8,0.47,937.4
+745,ORD00745,03-08-2025,04-08-2025,Kaitlin Small,Home Office,Bangalore,Fashion,Same Beauty,8407.51,9,0.37,2188.11
+746,ORD00746,19-11-2025,24-11-2025,Dana Espinoza,Home Office,Mumbai,Fashion,This Grocery,9155.59,1,0.06,1401.18
+747,ORD00747,19-09-2024,20-09-2024,Becky Yates,Corporate,Mumbai,Fashion,Officer Furniture,7496.93,5,0.29,2442.87
+748,ORD00748,08-02-2025,11-02-2025,Jasmine Miller,Consumer,Chennai,Grocery,Research Electronics,1536.78,6,0.37,420.96
+749,ORD00749,07-07-2024,10-07-2024,Madison Bennett,Corporate,Chennai,Furniture,Reality Beauty,7625.88,2,0.21,-1335.43
+750,ORD00750,19-02-2025,26-02-2025,Richard Ortiz,Consumer,Hyderabad,Grocery,Wife Furniture,2456.78,4,0.4,246.57
+751,ORD00751,19-11-2025,23-11-2025,Timothy Petty,Home Office,Chennai,Grocery,Each Grocery,3447.91,2,0.13,-211.99
+752,ORD00752,06-12-2025,07-12-2025,Jeremy Hogan,Home Office,Hyderabad,Furniture,Practice Grocery,1131.34,8,0.05,-163.6
+753,ORD00753,10-07-2025,17-07-2025,Stephen Edwards,Corporate,Pune,Grocery,Minute Furniture,7677.13,9,0.09,2574.45
+754,ORD00754,05-09-2025,11-09-2025,Ronald Joyce,Consumer,Delhi,Furniture,Hear Furniture,5867.52,3,0.3,-579.25
+755,ORD00755,30-08-2025,02-09-2025,Amanda Lewis,Consumer,Delhi,Beauty,Civil Beauty,4906.04,9,0.43,-852
+756,ORD00756,21-10-2025,24-10-2025,Dustin Munoz,Home Office,Hyderabad,Fashion,Century Electronics,2139.91,10,0.01,327.72
+757,ORD00757,17-07-2025,22-07-2025,Jennifer Weaver,Consumer,Mumbai,Furniture,Officer Beauty,3175.77,7,0.21,757.57
+758,ORD00758,28-12-2024,31-12-2024,Jack Jones,Consumer,Mumbai,Furniture,Oil Electronics,9360.23,4,0.47,2212.38
+759,ORD00759,18-02-2025,19-02-2025,Stephanie Tapia,Consumer,Mumbai,Beauty,Head Grocery,1684.13,9,0.24,-16.89
+760,ORD00760,02-12-2024,04-12-2024,Michael Perez,Corporate,Pune,Electronics,Area Fashion,8124.5,5,0.34,2003.48
+761,ORD00761,22-03-2026,27-03-2026,Tammy Perry,Consumer,Mumbai,Fashion,Head Beauty,3927.32,10,0.13,1310.76
+762,ORD00762,10-08-2025,15-08-2025,Paul Woodard,Corporate,Chennai,Grocery,Personal Beauty,3870.55,5,0,26.33
+763,ORD00763,31-01-2026,05-02-2026,Joe Elliott,Corporate,Hyderabad,Grocery,Make Beauty,2977.84,4,0.4,-562.46
+764,ORD00764,14-08-2025,16-08-2025,Cynthia Harris,Consumer,Delhi,Furniture,Stay Beauty,3390.85,7,0.31,665.66
+765,ORD00765,22-10-2024,29-10-2024,Troy Walters,Home Office,Mumbai,Beauty,Modern Beauty,750.02,4,0.02,173.24
+766,ORD00766,20-09-2025,24-09-2025,Katie Williams,Home Office,Delhi,Beauty,Agree Fashion,7556.85,1,0.33,2074.62
+767,ORD00767,22-09-2025,24-09-2025,Teresa Walker,Home Office,Pune,Grocery,Improve Electronics,5929.57,9,0.38,1165.88
+768,ORD00768,28-06-2025,02-07-2025,Erin Jones,Corporate,Hyderabad,Grocery,Possible Electronics,5163.24,4,0.28,1404.84
+769,ORD00769,07-11-2025,11-11-2025,Brian Davis,Home Office,Chennai,Beauty,Common Grocery,1293.12,3,0.09,-3.56
+770,ORD00770,29-10-2025,01-11-2025,Ricky Johnson,Consumer,Pune,Furniture,Nature Fashion,726.41,2,0.42,-138.84
+771,ORD00771,10-03-2025,13-03-2025,Christina Kane,Corporate,Mumbai,Beauty,Well Electronics,8713.03,1,0.43,1481.56
+772,ORD00772,24-01-2025,25-01-2025,Jose Allen,Home Office,Pune,Grocery,Available Beauty,6574.16,9,0.38,453.4
+773,ORD00773,11-02-2026,18-02-2026,Michael Bowen,Home Office,Bangalore,Furniture,Data Electronics,1197.32,7,0.29,296.01
+774,ORD00774,29-12-2024,01-01-2025,Amy Moore,Corporate,Pune,Fashion,Itself Grocery,5318.34,5,0.25,1022.22
+775,ORD00775,17-07-2025,22-07-2025,Vanessa Cole,Corporate,Hyderabad,Fashion,Guess Electronics,631.7,6,0.25,0.32
+776,ORD00776,17-04-2025,18-04-2025,Andrea Wood,Corporate,Chennai,Electronics,World Grocery,4226.2,6,0.37,987.36
+777,ORD00777,24-05-2024,30-05-2024,David Cummings,Corporate,Hyderabad,Grocery,Wear Grocery,4779.68,2,0.21,1071.84
+778,ORD00778,29-12-2025,01-01-2026,David Burton,Consumer,Bangalore,Electronics,Admit Furniture,6093.75,6,0.39,1353.87
+779,ORD00779,24-09-2024,26-09-2024,Ryan Scott,Consumer,Mumbai,Electronics,Among Fashion,5122.05,2,0.35,796.82
+780,ORD00780,29-06-2024,01-07-2024,Michael Cunningham,Corporate,Delhi,Fashion,Fly Electronics,5087.76,3,0.18,920.56
+781,ORD00781,17-04-2026,19-04-2026,Jose Norris,Home Office,Bangalore,Furniture,Picture Fashion,4942.55,7,0.44,1458.23
+782,ORD00782,07-08-2024,09-08-2024,Nicholas Moody,Home Office,Mumbai,Beauty,Newspaper Furniture,6040.45,9,0.46,-402.94
+783,ORD00783,26-01-2026,30-01-2026,Eric Graham,Corporate,Mumbai,Furniture,Pattern Grocery,3973.68,5,0.4,-203.53
+784,ORD00784,16-12-2025,17-12-2025,John Mayo,Consumer,Bangalore,Fashion,Tv Fashion,6720.82,6,0.47,-61.94
+785,ORD00785,27-10-2024,29-10-2024,James Smith,Corporate,Hyderabad,Beauty,Hand Beauty,1289.33,3,0.06,-243.19
+786,ORD00786,14-09-2024,15-09-2024,John Ellis,Corporate,Bangalore,Fashion,Instead Furniture,7206.95,10,0.18,825.24
+787,ORD00787,02-02-2025,04-02-2025,Jamie Adams,Home Office,Hyderabad,Electronics,Magazine Beauty,3187.68,8,0.38,-207.24
+788,ORD00788,28-12-2024,01-01-2025,Gina Pena,Home Office,Mumbai,Fashion,Education Beauty,6071.81,4,0.45,1104.88
+789,ORD00789,19-11-2024,26-11-2024,Daniel Lang,Consumer,Hyderabad,Fashion,Share Fashion,7816.19,10,0.2,-1519.12
+790,ORD00790,18-04-2025,24-04-2025,Dawn Garcia,Home Office,Delhi,Fashion,Final Electronics,3924.7,6,0.13,-549.14
+791,ORD00791,02-05-2025,05-05-2025,Jennifer Clark,Home Office,Hyderabad,Fashion,Hope Furniture,9851.15,6,0.41,-1718.2
+792,ORD00792,19-06-2025,23-06-2025,Meagan Day,Consumer,Hyderabad,Furniture,Such Electronics,5785.54,5,0.49,-162.83
+793,ORD00793,04-09-2025,10-09-2025,Paul Cox,Corporate,Delhi,Beauty,Matter Furniture,4820.18,7,0.45,775.55
+794,ORD00794,07-10-2025,08-10-2025,Mr. James Jordan,Corporate,Pune,Beauty,Between Electronics,8011.22,3,0.11,924.16
+795,ORD00795,07-08-2024,09-08-2024,William Brennan,Consumer,Delhi,Electronics,Day Furniture,6403.11,3,0.26,-1250.76
+796,ORD00796,27-10-2025,01-11-2025,Heather Paul,Corporate,Chennai,Fashion,Free Electronics,4902.55,10,0.34,1059.71
+797,ORD00797,09-08-2025,14-08-2025,Thomas Martin,Home Office,Mumbai,Beauty,Market Furniture,5860.02,9,0.44,-125.84
+798,ORD00798,22-06-2025,26-06-2025,Adam Galvan,Home Office,Bangalore,Electronics,Exactly Grocery,7149.89,6,0.07,-327.44
+799,ORD00799,05-04-2025,06-04-2025,Blake Cameron,Corporate,Hyderabad,Electronics,Level Furniture,6749.42,5,0.33,-1347
+800,ORD00800,10-12-2024,14-12-2024,Edward Bennett,Home Office,Delhi,Furniture,Economy Fashion,8414.4,8,0.07,-1030.22
+801,ORD00801,12-09-2024,14-09-2024,Mary Stein,Corporate,Hyderabad,Furniture,Dinner Electronics,1666.61,6,0.01,426.1
+802,ORD00802,10-11-2025,11-11-2025,Danny Huffman,Home Office,Chennai,Electronics,Before Electronics,3279.71,4,0.03,-337.91
+803,ORD00803,29-04-2026,30-04-2026,Gary Rodriguez,Home Office,Chennai,Fashion,Personal Grocery,468.05,4,0.32,113.77
+804,ORD00804,19-04-2026,23-04-2026,Rhonda Robinson,Corporate,Delhi,Furniture,Quickly Grocery,9755.39,9,0.38,2445.58
+805,ORD00805,21-04-2026,28-04-2026,Stephanie Simmons,Corporate,Delhi,Grocery,History Furniture,2779.21,1,0.41,-265.45
+806,ORD00806,29-08-2025,05-09-2025,Isaiah Perkins,Corporate,Mumbai,Furniture,Billion Beauty,3042.52,7,0.18,185.97
+807,ORD00807,10-02-2026,14-02-2026,Stephen Villegas,Home Office,Mumbai,Furniture,Whatever Beauty,3943.07,3,0.22,799.22
+808,ORD00808,13-01-2026,18-01-2026,Tyler Martinez,Consumer,Pune,Grocery,Site Beauty,7000.55,6,0.34,-446.72
+809,ORD00809,01-04-2026,06-04-2026,Kellie Suarez,Home Office,Chennai,Electronics,Family Fashion,7101.47,7,0.05,1263.96
+810,ORD00810,02-03-2026,07-03-2026,Laura Smith,Home Office,Mumbai,Furniture,Give Beauty,619.01,3,0.34,-69.01
+811,ORD00811,27-06-2025,30-06-2025,Andrea Summers,Consumer,Pune,Fashion,Talk Beauty,8847.1,4,0.08,-20.52
+812,ORD00812,15-12-2024,18-12-2024,Michael Reed,Corporate,Mumbai,Beauty,Itself Beauty,7278.11,4,0.24,-836.5
+813,ORD00813,16-09-2024,22-09-2024,Erin Campbell MD,Corporate,Delhi,Fashion,Soldier Grocery,2537.94,7,0.42,725.19
+814,ORD00814,13-09-2025,20-09-2025,Gary Hunt,Consumer,Hyderabad,Beauty,Fish Furniture,428.72,6,0.26,5.87
+815,ORD00815,19-01-2026,21-01-2026,Joshua Martinez,Corporate,Pune,Furniture,Wish Furniture,7705.31,9,0.45,1206.14
+816,ORD00816,26-01-2026,30-01-2026,Jason Walker,Consumer,Delhi,Fashion,Understand Electronics,6245.84,10,0.28,1874.21
+817,ORD00817,28-08-2025,31-08-2025,Erin Murphy,Corporate,Pune,Electronics,Almost Furniture,5412.14,3,0.27,-299.88
+818,ORD00818,02-01-2026,04-01-2026,John Rodriguez,Corporate,Hyderabad,Electronics,Institution Grocery,5723.35,5,0.27,1597.72
+819,ORD00819,14-06-2025,20-06-2025,Shawn Washington,Home Office,Hyderabad,Electronics,Late Grocery,792.49,9,0.14,166.5
+820,ORD00820,18-06-2025,25-06-2025,Kenneth Brock,Home Office,Delhi,Electronics,Allow Electronics,4340.65,1,0.43,625.44
+821,ORD00821,21-12-2024,26-12-2024,Kevin Arias,Corporate,Delhi,Fashion,Significant Grocery,8527.96,5,0.39,-834.11
+822,ORD00822,24-10-2025,30-10-2025,Susan Garcia,Home Office,Pune,Grocery,Summer Beauty,8682.81,10,0.42,571.97
+823,ORD00823,16-10-2025,20-10-2025,Amber Greene,Corporate,Delhi,Grocery,Born Electronics,8964.61,6,0.24,2401.21
+824,ORD00824,20-09-2024,27-09-2024,Jason Haley,Consumer,Mumbai,Fashion,Meet Electronics,8898.04,5,0.01,2780.56
+825,ORD00825,16-08-2024,18-08-2024,Jeremy Kennedy,Consumer,Mumbai,Beauty,Collection Beauty,3028.96,9,0.27,231.47
+826,ORD00826,14-02-2025,19-02-2025,Paula Stephens,Consumer,Pune,Beauty,Country Fashion,1548.69,7,0.48,-163.73
+827,ORD00827,19-12-2025,24-12-2025,Kaitlin Mendoza,Corporate,Hyderabad,Furniture,Product Beauty,4971.88,3,0.43,-486.05
+828,ORD00828,14-11-2024,16-11-2024,Rick Garcia,Consumer,Chennai,Beauty,Skin Electronics,5439.81,7,0.19,-571.39
+829,ORD00829,02-09-2025,07-09-2025,James Ewing,Consumer,Chennai,Beauty,But Beauty,5305.21,3,0.24,211.83
+830,ORD00830,06-04-2026,09-04-2026,Lisa Olson,Consumer,Chennai,Furniture,Reflect Electronics,9676.65,1,0.21,-1904.8
+831,ORD00831,05-02-2026,10-02-2026,Jason Brown,Home Office,Pune,Electronics,Sometimes Fashion,8827.46,5,0.16,2876.71
+832,ORD00832,16-06-2025,19-06-2025,Stephanie Farmer,Home Office,Mumbai,Furniture,Minute Beauty,2464.06,5,0.01,-191.65
+833,ORD00833,26-05-2025,30-05-2025,Bruce Ayala MD,Consumer,Pune,Electronics,Have Furniture,1522.99,9,0.06,-77.67
+834,ORD00834,02-08-2024,09-08-2024,Kenneth Gates,Consumer,Hyderabad,Grocery,Fine Beauty,3354.41,6,0.13,444.7
+835,ORD00835,04-06-2024,06-06-2024,Shawn Kim,Consumer,Chennai,Beauty,Want Electronics,8583.76,8,0.3,-43.66
+836,ORD00836,03-11-2024,07-11-2024,Barbara Ramsey,Corporate,Bangalore,Fashion,Take Electronics,834.86,10,0.13,162.25
+837,ORD00837,08-07-2025,10-07-2025,Kari Stewart,Corporate,Chennai,Electronics,Water Electronics,2781.8,4,0.44,593.51
+838,ORD00838,09-06-2025,12-06-2025,Heather Bowman,Consumer,Delhi,Beauty,Stay Beauty,9282.96,8,0.47,2334.32
+839,ORD00839,13-01-2026,14-01-2026,Sharon Mcmillan,Consumer,Hyderabad,Grocery,Senior Furniture,7251.84,7,0.36,-74.21
+840,ORD00840,08-02-2026,15-02-2026,Joseph Bean,Corporate,Bangalore,Electronics,Director Beauty,6106.33,6,0.03,1844.16
+841,ORD00841,29-06-2025,03-07-2025,Shannon White,Corporate,Bangalore,Grocery,Sell Furniture,6035.47,5,0.38,-1095.92
+842,ORD00842,23-09-2025,27-09-2025,Randy Higgins,Corporate,Delhi,Electronics,Force Fashion,9586.07,2,0.44,313.19
+843,ORD00843,04-11-2025,09-11-2025,Shannon Soto,Consumer,Delhi,Furniture,Determine Furniture,5829.2,5,0.47,786.47
+844,ORD00844,01-02-2026,03-02-2026,Manuel Young,Consumer,Chennai,Electronics,Hot Electronics,2882.25,3,0.19,-572.42
+845,ORD00845,20-04-2026,21-04-2026,Jonathan Valentine,Home Office,Mumbai,Fashion,Teacher Electronics,9247.17,5,0.5,-1701.84
+846,ORD00846,27-04-2025,29-04-2025,Carla Wright,Home Office,Delhi,Beauty,Thousand Fashion,9789.23,8,0.37,1852.82
+847,ORD00847,24-07-2025,31-07-2025,Becky Kelly,Corporate,Hyderabad,Grocery,Coach Fashion,4975.13,4,0.15,-490.89
+848,ORD00848,03-08-2025,04-08-2025,Kayla Barnes,Home Office,Bangalore,Electronics,Movie Furniture,9560.25,6,0.11,2051.07
+849,ORD00849,09-05-2025,10-05-2025,Mark Christensen,Home Office,Bangalore,Electronics,Since Grocery,4056.67,5,0.48,-301.08
+850,ORD00850,27-08-2024,03-09-2024,Bruce Marquez,Corporate,Hyderabad,Electronics,Since Fashion,2643.88,10,0.21,663.27
+851,ORD00851,25-11-2025,26-11-2025,Mrs. Sara Murphy DDS,Corporate,Delhi,Electronics,Citizen Electronics,8992.08,2,0.28,-605.58
+852,ORD00852,15-06-2025,16-06-2025,Theodore Herrera,Consumer,Mumbai,Grocery,Everyone Grocery,6098.04,1,0.02,1365.46
+853,ORD00853,26-05-2024,29-05-2024,Adam Rojas,Corporate,Hyderabad,Beauty,Industry Fashion,6795.76,10,0,95.69
+854,ORD00854,20-12-2025,26-12-2025,Tammy Erickson,Home Office,Bangalore,Furniture,Item Fashion,9398.35,9,0.47,722.33
+855,ORD00855,02-09-2024,04-09-2024,Amanda Jimenez,Consumer,Chennai,Grocery,Third Electronics,4689.33,4,0.11,167.98
+856,ORD00856,14-10-2024,20-10-2024,Susan Scott,Consumer,Delhi,Beauty,Food Electronics,2597.33,5,0.17,151.81
+857,ORD00857,01-11-2024,02-11-2024,Dana Williams,Home Office,Chennai,Furniture,Difference Furniture,7914.75,8,0.2,786.24
+858,ORD00858,13-02-2025,18-02-2025,Keith Stewart,Home Office,Delhi,Beauty,Though Beauty,4488.15,1,0.47,-367.21
+859,ORD00859,04-10-2024,09-10-2024,Christina Taylor,Home Office,Pune,Fashion,Order Furniture,7418.16,7,0.49,314.97
+860,ORD00860,30-03-2025,31-03-2025,Robert Flores,Corporate,Pune,Beauty,Prepare Furniture,8949.55,8,0.17,966.38
+861,ORD00861,13-03-2025,19-03-2025,Don Warner,Home Office,Delhi,Grocery,Entire Grocery,6701.5,1,0.15,750.44
+862,ORD00862,21-07-2025,24-07-2025,Meredith Black,Consumer,Hyderabad,Fashion,Old Grocery,6573.56,9,0.09,-363.24
+863,ORD00863,30-05-2025,05-06-2025,Andrew Miller II,Home Office,Hyderabad,Furniture,Hundred Beauty,7063.66,3,0.48,-283.02
+864,ORD00864,20-08-2025,24-08-2025,Carlos Moore,Corporate,Hyderabad,Electronics,Best Electronics,5087.06,2,0.1,1595.78
+865,ORD00865,19-09-2024,20-09-2024,Ashlee Ortega,Home Office,Delhi,Grocery,Training Electronics,6606.65,1,0,613.01
+866,ORD00866,18-11-2025,23-11-2025,Elizabeth Johnson,Home Office,Delhi,Electronics,Prepare Fashion,1392.82,4,0.15,250.95
+867,ORD00867,11-09-2025,15-09-2025,Michael Arias,Consumer,Delhi,Electronics,Behind Electronics,1279.11,2,0.21,138.21
+868,ORD00868,28-10-2024,30-10-2024,James Smith,Home Office,Pune,Furniture,Bag Grocery,7419.72,2,0.21,863.7
+869,ORD00869,23-03-2026,26-03-2026,Dustin Williams DDS,Consumer,Hyderabad,Beauty,Doctor Furniture,4658.29,9,0.22,25.26
+870,ORD00870,07-04-2026,11-04-2026,Katie Jenkins,Corporate,Hyderabad,Furniture,Hit Electronics,1743.65,2,0.15,65.11
+871,ORD00871,09-10-2024,14-10-2024,Kristen Pratt,Home Office,Mumbai,Grocery,Believe Electronics,8406.42,10,0.05,729.9
+872,ORD00872,16-11-2025,20-11-2025,Adam Shaffer,Consumer,Hyderabad,Grocery,Beyond Grocery,1156.86,10,0.01,289.25
+873,ORD00873,06-02-2025,12-02-2025,Rita Baker,Corporate,Mumbai,Furniture,Century Beauty,8141.52,4,0.28,-44.5
+874,ORD00874,12-09-2024,13-09-2024,James Olson,Corporate,Delhi,Grocery,Care Grocery,5957.96,4,0.04,1808.98
+875,ORD00875,24-07-2024,29-07-2024,Kenneth Cervantes MD,Corporate,Hyderabad,Electronics,Situation Furniture,3600.56,4,0.1,482.87
+876,ORD00876,15-06-2024,20-06-2024,Peter Barnes PhD,Home Office,Mumbai,Beauty,Hold Beauty,6018.81,10,0.47,-997.42
+877,ORD00877,26-11-2025,02-12-2025,Darren Hill,Home Office,Pune,Grocery,Just Electronics,8572.62,7,0.26,-1396.18
+878,ORD00878,05-01-2026,10-01-2026,Shelley Jones,Corporate,Delhi,Fashion,Half Fashion,7146.41,8,0.28,30.24
+879,ORD00879,24-04-2025,30-04-2025,Michael Anderson,Home Office,Mumbai,Furniture,Week Fashion,8752.61,9,0.14,232.07
+880,ORD00880,14-07-2024,18-07-2024,Kimberly Ramsey,Home Office,Mumbai,Beauty,Land Fashion,6596.01,2,0.46,241.1
+881,ORD00881,02-05-2025,07-05-2025,Alison Andrews,Corporate,Mumbai,Beauty,Control Beauty,4312.35,8,0.02,521.83
+882,ORD00882,01-07-2024,05-07-2024,Toni Lee,Consumer,Delhi,Beauty,Including Furniture,7106.71,5,0.37,-1376.08
+883,ORD00883,05-01-2025,06-01-2025,Jessica Manning,Home Office,Pune,Furniture,Character Furniture,3673.46,3,0.11,771.82
+884,ORD00884,31-01-2025,03-02-2025,Christopher Johnson PhD,Consumer,Hyderabad,Grocery,Help Beauty,196.24,8,0.33,-8.57
+885,ORD00885,12-10-2025,14-10-2025,Daniel Young,Home Office,Chennai,Beauty,Store Grocery,4417.04,4,0.14,-361.87
+886,ORD00886,25-06-2025,26-06-2025,Sharon Daniels,Home Office,Mumbai,Furniture,List Beauty,4874.38,3,0.15,1523.46
+887,ORD00887,30-10-2024,03-11-2024,Jamie Harris,Consumer,Delhi,Fashion,Itself Beauty,5312.43,4,0.07,514.07
+888,ORD00888,09-06-2024,11-06-2024,Lori Hill,Corporate,Hyderabad,Beauty,Drug Furniture,1100.22,7,0.21,111.54
+889,ORD00889,20-03-2026,27-03-2026,Janet Robles,Corporate,Pune,Electronics,Effect Beauty,987.04,9,0.17,-161.42
+890,ORD00890,25-08-2024,31-08-2024,Ethan Osborn,Corporate,Hyderabad,Electronics,Only Grocery,2148.52,2,0.44,-365.32
+891,ORD00891,16-03-2025,19-03-2025,Angel Davidson,Consumer,Delhi,Fashion,One Beauty,976.03,10,0.44,-8.84
+892,ORD00892,16-07-2024,20-07-2024,Robert Moran,Consumer,Hyderabad,Furniture,Film Electronics,4178.77,3,0.15,1284.19
+893,ORD00893,10-01-2026,15-01-2026,Jamie Ortiz,Home Office,Pune,Fashion,Control Furniture,3245.03,8,0.35,-415.05
+894,ORD00894,02-03-2025,09-03-2025,Anita Lopez,Corporate,Hyderabad,Grocery,Despite Grocery,924.39,6,0.49,107.18
+895,ORD00895,05-05-2025,12-05-2025,William Hernandez,Corporate,Pune,Grocery,Pay Electronics,3880.64,8,0.19,394.66
+896,ORD00896,07-07-2025,10-07-2025,Stephanie Williamson,Consumer,Hyderabad,Electronics,Hold Beauty,6227.31,3,0.15,634.61
+897,ORD00897,07-04-2025,08-04-2025,John Rodriguez,Consumer,Chennai,Furniture,Open Beauty,6398.08,3,0.12,407.04
+898,ORD00898,03-09-2024,05-09-2024,Corey King,Home Office,Mumbai,Beauty,Week Electronics,6648.86,7,0.04,892.05
+899,ORD00899,08-07-2025,13-07-2025,Rachel Peters,Consumer,Chennai,Grocery,Economy Beauty,7418.82,10,0.25,2218.76
+900,ORD00900,08-05-2024,14-05-2024,Cynthia Henry,Home Office,Bangalore,Furniture,Former Grocery,7903.95,7,0.43,-680.86
+901,ORD00901,05-06-2025,12-06-2025,Erica Francis,Consumer,Bangalore,Furniture,Total Furniture,3596.4,1,0.16,854.44
+902,ORD00902,29-07-2025,03-08-2025,Jesse Smith,Home Office,Delhi,Fashion,How Furniture,1400.87,5,0.37,-276.97
+903,ORD00903,01-09-2024,04-09-2024,Johnny Terry,Consumer,Hyderabad,Furniture,Whole Furniture,9937.46,5,0.12,1419.24
+904,ORD00904,25-03-2026,27-03-2026,Travis Moore,Home Office,Chennai,Fashion,Require Beauty,1560.05,5,0.46,515.36
+905,ORD00905,22-05-2025,28-05-2025,Eric Burgess,Corporate,Hyderabad,Grocery,Within Grocery,887.31,9,0.34,131.01
+906,ORD00906,20-09-2024,25-09-2024,Thomas Wilkerson,Corporate,Mumbai,Electronics,Job Grocery,9275.73,10,0.17,839.06
+907,ORD00907,05-04-2026,07-04-2026,Jason Coleman,Consumer,Bangalore,Fashion,Purpose Beauty,4475.37,7,0.1,1088.76
+908,ORD00908,09-06-2024,12-06-2024,Jordan Garza,Home Office,Chennai,Furniture,Open Grocery,2679.74,7,0.04,906.41
+909,ORD00909,02-11-2024,06-11-2024,Melissa Richards,Consumer,Mumbai,Fashion,She Fashion,6019.74,1,0.24,364.99
+910,ORD00910,16-04-2025,17-04-2025,Jennifer Warner,Corporate,Pune,Fashion,State Furniture,8435.97,4,0.11,-1051.75
+911,ORD00911,25-05-2025,29-05-2025,Melanie Jones,Consumer,Chennai,Electronics,Thousand Beauty,3485.21,6,0.15,-530.8
+912,ORD00912,18-06-2024,19-06-2024,Nancy Wise,Consumer,Chennai,Grocery,Old Grocery,7630.98,3,0.02,1699.07
+913,ORD00913,20-09-2025,22-09-2025,Michael Harris,Corporate,Hyderabad,Fashion,Market Furniture,1361.22,8,0.2,-42.22
+914,ORD00914,28-01-2026,01-02-2026,Eric Stephenson,Corporate,Hyderabad,Beauty,Research Furniture,3280.97,7,0.39,704.76
+915,ORD00915,10-07-2025,13-07-2025,Justin Rivera,Consumer,Hyderabad,Furniture,Center Beauty,6761.85,6,0.43,2231.24
+916,ORD00916,23-04-2026,25-04-2026,Daniel Scott,Corporate,Chennai,Fashion,Blood Electronics,1196.09,7,0.13,127.32
+917,ORD00917,10-07-2024,14-07-2024,Colin Decker,Home Office,Chennai,Furniture,Whether Fashion,1209.18,1,0.35,60.97
+918,ORD00918,21-03-2026,24-03-2026,Vernon Herrera,Corporate,Bangalore,Fashion,Military Beauty,3184.47,1,0.2,504.94
+919,ORD00919,25-11-2025,29-11-2025,Colton Moore,Home Office,Pune,Furniture,Bad Furniture,7090.94,1,0.46,-1001.27
+920,ORD00920,15-06-2025,20-06-2025,Kathleen Holt,Corporate,Chennai,Furniture,Lay Electronics,7018.95,8,0.15,1279.72
+921,ORD00921,07-06-2024,08-06-2024,Donna Rodgers,Consumer,Bangalore,Fashion,Congress Beauty,1749.67,3,0.48,599.48
+922,ORD00922,12-09-2025,18-09-2025,Timothy Johnson,Home Office,Bangalore,Grocery,Computer Fashion,5243.95,7,0.03,1553.5
+923,ORD00923,01-04-2025,03-04-2025,Aaron Curtis,Home Office,Pune,Fashion,Send Beauty,265.26,8,0.22,-14.35
+924,ORD00924,05-07-2024,06-07-2024,Eric Young,Home Office,Bangalore,Beauty,Imagine Fashion,2971.25,6,0.03,227.17
+925,ORD00925,15-12-2025,16-12-2025,Johnny Freeman,Home Office,Bangalore,Furniture,Speak Fashion,9473.78,9,0.01,-115.37
+926,ORD00926,09-07-2025,10-07-2025,Donald Spencer,Consumer,Chennai,Electronics,Far Grocery,1492.4,4,0.29,127.6
+927,ORD00927,24-12-2025,31-12-2025,Richard Mendez,Consumer,Delhi,Grocery,Along Electronics,4314.64,1,0.48,324.55
+928,ORD00928,02-06-2024,08-06-2024,Mia Simpson,Home Office,Hyderabad,Beauty,Strong Grocery,1708.06,6,0.46,224.45
+929,ORD00929,12-01-2025,14-01-2025,Mr. Michael Freeman,Consumer,Pune,Beauty,Responsibility Furniture,7752.19,5,0.17,77.94
+930,ORD00930,22-12-2024,28-12-2024,Donald Sanders,Home Office,Delhi,Beauty,Lose Furniture,9427.57,1,0.18,1857.52
+931,ORD00931,12-12-2024,17-12-2024,Christopher Wheeler,Consumer,Mumbai,Furniture,Wish Electronics,5268.03,8,0.15,1637.58
+932,ORD00932,24-03-2025,28-03-2025,Allison Powell,Home Office,Chennai,Furniture,Herself Beauty,7379.56,3,0.08,-412.06
+933,ORD00933,03-05-2026,06-05-2026,Wyatt Young,Consumer,Delhi,Fashion,Gun Fashion,5114.33,3,0.4,-650.06
+934,ORD00934,12-05-2024,13-05-2024,Kristopher Allison,Consumer,Pune,Electronics,Like Electronics,880.54,4,0.05,-30.17
+935,ORD00935,24-08-2025,29-08-2025,Virginia Griffin,Consumer,Mumbai,Furniture,Eye Electronics,7406.26,4,0.01,2578.25
+936,ORD00936,18-12-2024,19-12-2024,Anne Lowe,Corporate,Chennai,Fashion,Land Beauty,2540.02,2,0.02,572.41
+937,ORD00937,09-05-2025,16-05-2025,Russell Alexander,Consumer,Mumbai,Beauty,Effect Fashion,5948.7,10,0.45,-689.61
+938,ORD00938,09-06-2024,11-06-2024,Leah Porter,Consumer,Mumbai,Beauty,Through Beauty,1996.92,1,0.43,-42.59
+939,ORD00939,07-11-2024,08-11-2024,Brandon Petty,Consumer,Pune,Grocery,Off Beauty,2589.16,4,0.24,-337.69
+940,ORD00940,03-10-2024,05-10-2024,Kurt Chapman,Corporate,Chennai,Beauty,Book Furniture,4180.79,10,0.33,191.47
+941,ORD00941,14-10-2025,18-10-2025,Melanie Watson,Corporate,Mumbai,Furniture,Left Electronics,8423.48,4,0.28,-1497.43
+942,ORD00942,29-04-2025,30-04-2025,Corey Rangel,Consumer,Pune,Grocery,Difference Furniture,5038.87,4,0.33,868.85
+943,ORD00943,05-03-2025,12-03-2025,Adam Jackson,Consumer,Pune,Electronics,Music Beauty,8673.29,2,0.2,2053.27
+944,ORD00944,21-04-2025,26-04-2025,Dylan Wilson,Corporate,Mumbai,Furniture,Gas Grocery,3761.36,3,0.39,-438.35
+945,ORD00945,10-12-2024,15-12-2024,Melissa Martinez,Home Office,Delhi,Beauty,Enough Furniture,1024.86,8,0.28,119.52
+946,ORD00946,21-02-2025,23-02-2025,Blake Franklin,Home Office,Mumbai,Furniture,Structure Electronics,8297.75,5,0.38,2309.63
+947,ORD00947,13-09-2025,15-09-2025,Jill Johnson,Consumer,Hyderabad,Electronics,Development Furniture,6247.65,3,0.33,657.03
+948,ORD00948,08-11-2025,14-11-2025,Lucas Colon,Consumer,Hyderabad,Grocery,Speech Electronics,3901.33,2,0.14,-218.42
+949,ORD00949,07-11-2024,11-11-2024,Monica Jones,Corporate,Bangalore,Furniture,Foreign Beauty,3873.14,3,0.35,-355.14
+950,ORD00950,25-02-2026,03-03-2026,Michelle Delgado,Consumer,Hyderabad,Fashion,Idea Grocery,727.94,5,0.26,81.36
+951,ORD00951,18-01-2025,21-01-2025,Richard Robinson,Home Office,Bangalore,Electronics,Stay Grocery,9313.88,6,0.19,3100.35
+952,ORD00952,23-03-2025,24-03-2025,Tina Johnson,Corporate,Hyderabad,Furniture,Mouth Electronics,4737.19,2,0.25,666.1
+953,ORD00953,31-08-2024,01-09-2024,Jesse Harris,Home Office,Bangalore,Electronics,Hotel Beauty,8882.88,7,0.37,-894.51
+954,ORD00954,04-04-2025,06-04-2025,Michael Randall,Corporate,Mumbai,Furniture,Ask Fashion,7267.29,9,0.15,-250.09
+955,ORD00955,22-05-2024,23-05-2024,Derek Reyes,Consumer,Hyderabad,Fashion,Exactly Electronics,2256.47,1,0.2,-237.07
+956,ORD00956,03-03-2026,10-03-2026,Samantha Singh,Home Office,Chennai,Electronics,Try Beauty,9135.4,3,0.12,-137.11
+957,ORD00957,09-01-2026,15-01-2026,Jonathan Hale,Corporate,Delhi,Furniture,Fact Furniture,3539.54,2,0.1,1051.85
+958,ORD00958,17-09-2025,24-09-2025,Kimberly Rios,Home Office,Hyderabad,Grocery,Spring Furniture,3370.03,6,0.49,-508.79
+959,ORD00959,07-11-2025,14-11-2025,Shawn Rodgers,Consumer,Delhi,Fashion,Challenge Electronics,9672.59,3,0.14,2957.77
+960,ORD00960,27-04-2026,03-05-2026,Dawn Mcgrath,Home Office,Bangalore,Furniture,Up Furniture,4071.47,1,0.27,391.5
+961,ORD00961,09-06-2024,13-06-2024,Amanda Dudley,Consumer,Mumbai,Electronics,Left Beauty,1227.11,3,0.07,-231.01
+962,ORD00962,21-05-2024,27-05-2024,Andrew Floyd,Home Office,Delhi,Beauty,Arm Beauty,7607.39,10,0.06,2231.14
+963,ORD00963,04-01-2026,09-01-2026,James Horton,Consumer,Mumbai,Grocery,A Grocery,4578.5,9,0.15,163.59
+964,ORD00964,02-06-2024,08-06-2024,Brandi Gonzalez,Corporate,Bangalore,Fashion,Them Furniture,1925.63,3,0.11,672.58
+965,ORD00965,07-07-2025,10-07-2025,Karen Martinez,Consumer,Pune,Electronics,Movie Fashion,5731.79,3,0.45,-545.39
+966,ORD00966,21-11-2025,26-11-2025,Brian Avila,Consumer,Mumbai,Electronics,Different Electronics,2427.57,4,0.3,-263.18
+967,ORD00967,03-09-2025,10-09-2025,Trevor Becker,Home Office,Chennai,Fashion,No Grocery,4226.52,1,0.5,875.33
+968,ORD00968,08-01-2026,15-01-2026,Taylor Harris,Consumer,Pune,Beauty,Case Furniture,3482,4,0.44,-413.95
+969,ORD00969,07-05-2024,08-05-2024,Michael Reid,Corporate,Pune,Grocery,These Fashion,4407.04,5,0.35,537.74
+970,ORD00970,04-04-2026,05-04-2026,Joseph Salinas,Corporate,Chennai,Furniture,Second Fashion,4049.89,9,0.36,351.44
+971,ORD00971,22-05-2025,27-05-2025,Gregory Parks,Home Office,Delhi,Fashion,Traditional Fashion,1275.9,9,0.44,-23.09
+972,ORD00972,29-12-2024,03-01-2025,Belinda Krueger,Corporate,Pune,Electronics,Particular Furniture,3398.47,5,0.29,241.85
+973,ORD00973,03-07-2025,06-07-2025,Larry Mercer,Home Office,Bangalore,Fashion,Sometimes Grocery,563.65,5,0.28,137.23
+974,ORD00974,03-09-2024,07-09-2024,Matthew Lopez,Home Office,Mumbai,Furniture,At Grocery,3614.44,10,0.32,348.97
+975,ORD00975,14-08-2025,18-08-2025,Gary Holt,Home Office,Mumbai,Fashion,According Furniture,5148.06,4,0.02,-539.68
+976,ORD00976,19-07-2024,22-07-2024,Amy Gonzalez,Corporate,Delhi,Electronics,Civil Furniture,7634.83,3,0.14,1014.47
+977,ORD00977,22-11-2024,23-11-2024,Bonnie Newman,Home Office,Bangalore,Beauty,Explain Grocery,3793.93,6,0.28,762.63
+978,ORD00978,04-10-2024,11-10-2024,Robert Trevino,Corporate,Delhi,Beauty,Yeah Grocery,3799.05,1,0.36,-572.83
+979,ORD00979,27-06-2024,28-06-2024,Sandra Nunez,Consumer,Bangalore,Electronics,Anything Furniture,9910.87,3,0.39,1383.97
+980,ORD00980,15-12-2025,19-12-2025,Mr. Robert Gay,Consumer,Pune,Electronics,Offer Fashion,4375.94,5,0.33,904.13
+981,ORD00981,04-02-2026,06-02-2026,Eric Williams,Consumer,Chennai,Fashion,Color Beauty,692.08,8,0.17,237.69
+982,ORD00982,14-04-2026,18-04-2026,David Hernandez,Consumer,Delhi,Beauty,Side Grocery,9195.4,4,0.37,85.5
+983,ORD00983,11-05-2025,12-05-2025,Michelle Zavala,Consumer,Mumbai,Fashion,Serious Electronics,2197.54,2,0.16,141.72
+984,ORD00984,08-03-2026,11-03-2026,Meghan Parker,Consumer,Bangalore,Grocery,Nice Furniture,2575.79,8,0.14,237.74
+985,ORD00985,28-09-2024,02-10-2024,Andrew Ibarra,Corporate,Bangalore,Fashion,Or Fashion,848.94,5,0.28,83.73
+986,ORD00986,08-03-2025,15-03-2025,James Wood,Home Office,Mumbai,Furniture,Military Fashion,8481.91,9,0.4,905.73
+987,ORD00987,03-05-2026,08-05-2026,Benjamin Singh,Consumer,Bangalore,Beauty,Remember Fashion,4643.13,7,0.2,1334.43
+988,ORD00988,27-03-2026,01-04-2026,Laura Smith,Home Office,Delhi,Grocery,Performance Furniture,8249.12,2,0.07,-173.88
+989,ORD00989,20-01-2025,21-01-2025,Calvin Williamson,Corporate,Bangalore,Grocery,Machine Grocery,2572.59,6,0.38,531.46
+990,ORD00990,15-11-2025,22-11-2025,Jacob Sherman,Home Office,Hyderabad,Electronics,Reduce Fashion,4654.11,2,0.42,-646.01
+991,ORD00991,09-09-2025,16-09-2025,Sabrina Peters,Consumer,Chennai,Grocery,Fly Grocery,4410.47,2,0.15,556.35
+992,ORD00992,07-04-2025,09-04-2025,Dustin Lopez,Consumer,Bangalore,Furniture,Record Beauty,5521.34,5,0.35,1253.06
+993,ORD00993,02-12-2024,06-12-2024,Gary Peterson,Consumer,Mumbai,Electronics,Since Beauty,3417.6,2,0.29,276.16
+994,ORD00994,18-01-2026,19-01-2026,Peter Young,Home Office,Bangalore,Furniture,However Fashion,2358.97,2,0.45,-392.73
+995,ORD00995,24-07-2024,29-07-2024,Crystal Stewart,Corporate,Hyderabad,Grocery,May Fashion,9481.29,4,0.29,1362.6
+996,ORD00996,18-09-2024,25-09-2024,Cory Griffith,Corporate,Hyderabad,Fashion,Others Beauty,3547.91,8,0.17,-636.75
+997,ORD00997,24-03-2026,31-03-2026,Victoria Stewart,Home Office,Mumbai,Grocery,Purpose Beauty,1570.69,10,0.09,-39.25
+998,ORD00998,04-06-2024,09-06-2024,Sydney King,Home Office,Chennai,Fashion,Party Electronics,3528.24,4,0.34,514.72
+999,ORD00999,06-06-2025,09-06-2025,Kevin Werner,Corporate,Chennai,Fashion,Work Furniture,8567.98,9,0.18,2487.95
+1000,ORD01000,21-12-2024,26-12-2024,Diana Horne,Corporate,Mumbai,Furniture,Three Grocery,4565.75,7,0.02,-405.48
